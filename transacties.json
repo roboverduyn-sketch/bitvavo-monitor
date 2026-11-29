@@ -577,5 +577,14 @@
     "aankoopkoers": 0.086393,
     "bedrag_eur": 200.0,
     "kosten_eur": 0.5
+  },
+  {
+    "datum": "2026-11-29T11:56:59.993001+00:00",
+    "type": "AANKOOP",
+    "munt": "O-EUR",
+    "aantal": 282.44364878499454,
+    "aankoopkoers": 0.70634,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
   }
 ]

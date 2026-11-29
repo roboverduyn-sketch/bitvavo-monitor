@@ -1,22 +1,17 @@
 {
-  "cash": 4374.25126183326,
+  "cash": 4561.368278170198,
   "positions": {
     "XRP-EUR": {
       "buy_price": 0.85705,
       "amount": 232.77667216941023
     },
-    "UNI-EUR": {
-      "buy_price": 4.2635,
-      "amount": 46.79283379448646
-    },
-    "INJ-EUR": {
-      "buy_price": 5.6327,
-      "amount": 35.41840447437162
+    "LISTA-EUR": {
+      "buy_price": 0.086393,
+      "amount": 2309.229299628362
     }
   },
   "alerts": {
     "XRP-EUR": true,
-    "UNI-EUR": true,
-    "INJ-EUR": true
+    "LISTA-EUR": true
   }
 }

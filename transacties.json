@@ -607,5 +607,26 @@
     "aankoopkoers": 0.06545,
     "bedrag_eur": 200.0,
     "kosten_eur": 0.5
+  },
+  {
+    "datum": "2026-11-29T14:58:27.318418+00:00",
+    "type": "VERKOOP",
+    "munt": "LISTA-EUR",
+    "aantal": 2309.229299628362,
+    "aankoopkoers": 0.086393,
+    "verkoopkoers": 0.094087,
+    "opbrengst_eur": 216.73,
+    "kosten_eur": 0.54,
+    "resultaat_eur": 16.73,
+    "reden": "Winstdoel bereikt"
+  },
+  {
+    "datum": "2026-11-29T14:58:27.319410+00:00",
+    "type": "AANKOOP",
+    "munt": "HYPE-EUR",
+    "aantal": 3.39074471646741,
+    "aankoopkoers": 58.837,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
   }
 ]

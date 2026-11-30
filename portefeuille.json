@@ -1,22 +1,22 @@
 {
-  "cash": 4347.741908464361,
+  "cash": 4358.494400757092,
   "positions": {
     "XRP-EUR": {
       "buy_price": 0.85705,
       "amount": 232.77667216941023
     },
-    "HYPE-EUR": {
-      "buy_price": 58.837,
-      "amount": 3.39074471646741
-    },
     "PEPE-EUR": {
       "buy_price": 3.2212e-06,
       "amount": 61933828.04010711
+    },
+    "ETH-EUR": {
+      "buy_price": 1532.68,
+      "amount": 0.13016497043270156
     }
   },
   "alerts": {
     "XRP-EUR": true,
-    "HYPE-EUR": true,
-    "PEPE-EUR": true
+    "PEPE-EUR": true,
+    "ETH-EUR": true
   }
 }

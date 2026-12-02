@@ -1,5 +1,5 @@
 {
-  "cash": 4360.890382696823,
+  "cash": 4354.301930837185,
   "positions": {
     "XRP-EUR": {
       "buy_price": 0.85705,
@@ -9,14 +9,14 @@
       "buy_price": 1532.68,
       "amount": 0.13016497043270156
     },
-    "QNT-EUR": {
-      "buy_price": 136.929,
-      "amount": 1.45696855218977
+    "USELESS-EUR": {
+      "buy_price": 0.0938,
+      "amount": 2126.8789646353202
     }
   },
   "alerts": {
     "XRP-EUR": true,
     "ETH-EUR": true,
-    "QNT-EUR": true
+    "USELESS-EUR": true
   }
 }

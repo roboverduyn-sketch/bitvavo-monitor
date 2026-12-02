@@ -754,5 +754,26 @@
     "aankoopkoers": 136.929,
     "bedrag_eur": 200.0,
     "kosten_eur": 0.5
+  },
+  {
+    "datum": "2026-12-02T19:10:45.417219+00:00",
+    "type": "VERKOOP",
+    "munt": "QNT-EUR",
+    "aantal": 1.45696855218977,
+    "aankoopkoers": 136.929,
+    "verkoopkoers": 133.082,
+    "opbrengst_eur": 193.41,
+    "kosten_eur": 0.48,
+    "resultaat_eur": -6.59,
+    "reden": "Verliesgrens bereikt"
+  },
+  {
+    "datum": "2026-12-02T19:10:45.418390+00:00",
+    "type": "AANKOOP",
+    "munt": "USELESS-EUR",
+    "aantal": 2126.8789646353202,
+    "aankoopkoers": 0.0938,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
   }
 ]

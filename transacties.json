@@ -712,5 +712,26 @@
     "aankoopkoers": 63.496,
     "bedrag_eur": 200.0,
     "kosten_eur": 0.5
+  },
+  {
+    "datum": "2026-12-02T02:20:41.922717+00:00",
+    "type": "VERKOOP",
+    "munt": "HYPE-EUR",
+    "aantal": 3.141949837514064,
+    "aankoopkoers": 63.496,
+    "verkoopkoers": 61.813,
+    "opbrengst_eur": 193.73,
+    "kosten_eur": 0.49,
+    "resultaat_eur": -6.27,
+    "reden": "Verliesgrens bereikt"
+  },
+  {
+    "datum": "2026-12-02T02:20:41.923769+00:00",
+    "type": "AANKOOP",
+    "munt": "TRUMP-EUR",
+    "aantal": 265.36478702153903,
+    "aankoopkoers": 0.7518,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
   }
 ]

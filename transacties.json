@@ -838,5 +838,50 @@
     "aankoopkoers": 0.026879,
     "bedrag_eur": 200.0,
     "kosten_eur": 0.5
+  },
+  {
+    "datum": "2026-12-03T09:53:32.034597+00:00",
+    "type": "VERKOOP",
+    "munt": "XRP-EUR",
+    "aantal": 232.77667216941023,
+    "aankoopkoers": 0.85705,
+    "verkoopkoers": 0.80688,
+    "opbrengst_eur": 187.35,
+    "kosten_eur": 0.47,
+    "resultaat_eur": -12.65,
+    "reden": "Verliesgrens bereikt"
+  },
+  {
+    "datum": "2026-12-03T09:53:32.035618+00:00",
+    "type": "VERKOOP",
+    "munt": "MON-EUR",
+    "aantal": 24641.952431175025,
+    "aankoopkoers": 0.008096,
+    "verkoopkoers": 0.007775,
+    "opbrengst_eur": 191.11,
+    "kosten_eur": 0.48,
+    "resultaat_eur": -8.89,
+    "reden": "Verliesgrens bereikt"
+  },
+  {
+    "datum": "2026-12-03T09:53:32.036652+00:00",
+    "type": "VERKOOP",
+    "munt": "PNUT-EUR",
+    "aantal": 7422.197510427956,
+    "aankoopkoers": 0.026879,
+    "verkoopkoers": 0.024714,
+    "opbrengst_eur": 182.97,
+    "kosten_eur": 0.46,
+    "resultaat_eur": -17.03,
+    "reden": "Verliesgrens bereikt"
+  },
+  {
+    "datum": "2026-12-03T09:53:32.037977+00:00",
+    "type": "AANKOOP",
+    "munt": "USELESS-EUR",
+    "aantal": 2300.972825424645,
+    "aankoopkoers": 0.086703,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
   }
 ]

@@ -310,7 +310,7 @@ def main():
             and volume_verandering >= 5.0
         ):
 
-            kandidaten.append((volume, naam, koers, stijging))
+            kandidaten.append((volume_verandering, naam, koers, stijging))
 
     kandidaten.sort(reverse=True)
 
@@ -408,7 +408,7 @@ def main():
 
     # Zoek nieuwe mogelijke koopkansen.
 
-    for _, naam, koers, stijging in kandidaten:
+    for volume_verandering, naam, koers, stijging in kandidaten:
 
         if len(positions) >= MAX_POSITIONS:
 
@@ -465,7 +465,7 @@ def main():
             f"Koers: EUR {koers:.8g}\n"
 
             f"Stijging afgelopen 24 uur: {stijging:+.2f}%\n"
-
+            f"Volumestijging: {volume_verandering:+.2f}%\n"
             f"Fictief aankoopbedrag: EUR {BUY_EUR:.2f}\n"
 
             "Waarom? De munt stijgt en wordt "

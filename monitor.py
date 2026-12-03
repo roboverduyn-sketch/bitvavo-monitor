@@ -60,6 +60,8 @@ def getal(value):
 
 def telegram(bericht):
 
+    import time
+
     token = os.environ.get("TELEGRAM_BOT_TOKEN")
 
     chat_id = os.environ.get("TELEGRAM_CHAT_ID")
@@ -82,9 +84,25 @@ def telegram(bericht):
 
     req = urllib.request.Request(url, data=data, method="POST")
 
-    with urllib.request.urlopen(req, timeout=20) as r:
+    for poging in range(3):
 
-        print("Telegram-status:", r.status)
+        try:
+
+            with urllib.request.urlopen(req, timeout=20) as r:
+
+                print("Telegram-status:", r.status)
+
+            return
+
+        except Exception as fout:
+
+            print(f"Telegram-poging {poging + 1} mislukt: {type(fout).__name__}")
+
+            if poging < 2:
+
+                time.sleep(5)
+
+    print("Telegram niet bereikbaar. Monitor gaat verder.")
 
 def laad_status():
 

@@ -1,5 +1,5 @@
 {
-  "cash": 4450.077264387517,
+  "cash": 4250.077264387517,
   "positions": {
     "INJ-EUR": {
       "buy_price": 5.742,
@@ -8,10 +8,15 @@
     "NEAR-EUR": {
       "buy_price": 3.0189,
       "amount": 66.08408588651264
+    },
+    "TRUMP-EUR": {
+      "buy_price": 0.76,
+      "amount": 262.501640635254
     }
   },
   "alerts": {
     "INJ-EUR": true,
-    "NEAR-EUR": true
+    "NEAR-EUR": true,
+    "TRUMP-EUR": true
   }
 }

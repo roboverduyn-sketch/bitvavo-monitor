@@ -976,5 +976,14 @@
     "aankoopkoers": 3.0189,
     "bedrag_eur": 200.0,
     "kosten_eur": 0.5
+  },
+  {
+    "datum": "2026-12-03T20:18:45.294881+00:00",
+    "type": "AANKOOP",
+    "munt": "TRUMP-EUR",
+    "aantal": 262.501640635254,
+    "aankoopkoers": 0.76,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
   }
 ]

@@ -796,5 +796,47 @@
     "aankoopkoers": 0.00838,
     "bedrag_eur": 200.0,
     "kosten_eur": 0.5
+  },
+  {
+    "datum": "2026-12-03T06:30:51.578494+00:00",
+    "type": "VERKOOP",
+    "munt": "ETH-EUR",
+    "aantal": 0.13016497043270156,
+    "aankoopkoers": 1532.68,
+    "verkoopkoers": 1479.06,
+    "opbrengst_eur": 192.04,
+    "kosten_eur": 0.48,
+    "resultaat_eur": -7.96,
+    "reden": "Verliesgrens bereikt"
+  },
+  {
+    "datum": "2026-12-03T06:30:51.579283+00:00",
+    "type": "VERKOOP",
+    "munt": "MON-EUR",
+    "aantal": 23806.831370261698,
+    "aankoopkoers": 0.00838,
+    "verkoopkoers": 0.008096,
+    "opbrengst_eur": 192.26,
+    "kosten_eur": 0.48,
+    "resultaat_eur": -7.74,
+    "reden": "Verliesgrens bereikt"
+  },
+  {
+    "datum": "2026-12-03T06:30:51.580271+00:00",
+    "type": "AANKOOP",
+    "munt": "MON-EUR",
+    "aantal": 24641.952431175025,
+    "aankoopkoers": 0.008096,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
+  },
+  {
+    "datum": "2026-12-03T06:30:51.581077+00:00",
+    "type": "AANKOOP",
+    "munt": "PNUT-EUR",
+    "aantal": 7422.197510427956,
+    "aankoopkoers": 0.026879,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
   }
 ]

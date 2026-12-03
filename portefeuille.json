@@ -1,22 +1,22 @@
 {
-  "cash": 4347.304647925062,
+  "cash": 4331.603401097039,
   "positions": {
     "XRP-EUR": {
       "buy_price": 0.85705,
       "amount": 232.77667216941023
     },
-    "ETH-EUR": {
-      "buy_price": 1532.68,
-      "amount": 0.13016497043270156
-    },
     "MON-EUR": {
-      "buy_price": 0.00838,
-      "amount": 23806.831370261698
+      "buy_price": 0.008096,
+      "amount": 24641.952431175025
+    },
+    "PNUT-EUR": {
+      "buy_price": 0.026879,
+      "amount": 7422.197510427956
     }
   },
   "alerts": {
     "XRP-EUR": true,
-    "ETH-EUR": true,
-    "MON-EUR": true
+    "MON-EUR": true,
+    "PNUT-EUR": true
   }
 }

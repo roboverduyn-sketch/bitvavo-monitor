@@ -307,7 +307,7 @@ def main():
             MIN_RISE <= stijging <= MAX_RISE
 
             and volume >= MIN_VOLUME
-
+            and volume_verandering >= 5.0
         ):
 
             kandidaten.append((volume, naam, koers, stijging))

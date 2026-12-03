@@ -1,12 +1,5 @@
 {
-  "cash": 4693.042496235531,
-  "positions": {
-    "USELESS-EUR": {
-      "buy_price": 0.086703,
-      "amount": 2300.972825424645
-    }
-  },
-  "alerts": {
-    "USELESS-EUR": true
-  }
+  "cash": 4879.370782988977,
+  "positions": {},
+  "alerts": {}
 }

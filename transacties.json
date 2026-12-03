@@ -883,5 +883,17 @@
     "aankoopkoers": 0.086703,
     "bedrag_eur": 200.0,
     "kosten_eur": 0.5
+  },
+  {
+    "datum": "2026-12-03T12:30:14.995102+00:00",
+    "type": "VERKOOP",
+    "munt": "USELESS-EUR",
+    "aantal": 2300.972825424645,
+    "aankoopkoers": 0.086703,
+    "verkoopkoers": 0.081181,
+    "opbrengst_eur": 186.33,
+    "kosten_eur": 0.47,
+    "resultaat_eur": -13.67,
+    "reden": "Verliesgrens bereikt"
   }
 ]

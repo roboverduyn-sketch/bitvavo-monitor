@@ -1,5 +1,22 @@
 {
-  "cash": 4879.370782988977,
-  "positions": {},
-  "alerts": {}
+  "cash": 4279.370782988977,
+  "positions": {
+    "HBAR-EUR": {
+      "buy_price": 0.048605,
+      "amount": 4104.541649681988
+    },
+    "FET-EUR": {
+      "buy_price": 0.11406,
+      "amount": 1749.0903636927321
+    },
+    "ARB-EUR": {
+      "buy_price": 0.11024,
+      "amount": 1809.699264176279
+    }
+  },
+  "alerts": {
+    "HBAR-EUR": true,
+    "FET-EUR": true,
+    "ARB-EUR": true
+  }
 }

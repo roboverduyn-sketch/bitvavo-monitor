@@ -895,5 +895,32 @@
     "kosten_eur": 0.47,
     "resultaat_eur": -13.67,
     "reden": "Verliesgrens bereikt"
+  },
+  {
+    "datum": "2026-12-03T15:41:02.332940+00:00",
+    "type": "AANKOOP",
+    "munt": "HBAR-EUR",
+    "aantal": 4104.541649681988,
+    "aankoopkoers": 0.048605,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
+  },
+  {
+    "datum": "2026-12-03T15:41:02.334269+00:00",
+    "type": "AANKOOP",
+    "munt": "FET-EUR",
+    "aantal": 1749.0903636927321,
+    "aankoopkoers": 0.11406,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
+  },
+  {
+    "datum": "2026-12-03T15:41:02.335551+00:00",
+    "type": "AANKOOP",
+    "munt": "ARB-EUR",
+    "aantal": 1809.699264176279,
+    "aankoopkoers": 0.11024,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
   }
 ]

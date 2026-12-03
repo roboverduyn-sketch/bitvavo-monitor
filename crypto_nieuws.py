@@ -31,7 +31,9 @@ def bewaar_verzonden_nieuws(gegevens):
         json.dump(gegevens[-500:], bestand, indent=2)
 NIEUWSBRONNEN = {
 
-    "CoinDesk": "https://www.coindesk.com/arc/outboundfeeds/rss/"
+    "CoinDesk": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+
+    "Cointelegraph": "https://cointelegraph.com/rss"
 
 }
 

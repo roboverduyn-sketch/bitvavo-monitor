@@ -405,7 +405,7 @@ def main():
             del positions[naam]
 
             alerts.pop(naam, None)
-
+            kandidaten = [k for k in kandidaten if k[1] != naam]
     # Zoek nieuwe mogelijke koopkansen.
 
     for volume_verandering, naam, koers, stijging in kandidaten:

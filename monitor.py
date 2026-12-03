@@ -284,7 +284,7 @@ def main():
         huidige_volumes[naam] = volume
         vorig_volume = getal(vorige_volumes.get(naam))
 
-        volume_verandering = ((volume / vorig_volume) - 1) * 100 if vorig_volume > 0 else None
+        volume_verandering = ((volume / vorig_volume) - 1) * 100 if vorig_volume > 0 else 0.0
         if naam == "BTC-EUR":
 
             print(f"BTC 24-uursvolume: EUR {volume:.2f}")

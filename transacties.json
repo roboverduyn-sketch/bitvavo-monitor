@@ -922,5 +922,38 @@
     "aankoopkoers": 0.11024,
     "bedrag_eur": 200.0,
     "kosten_eur": 0.5
+  },
+  {
+    "datum": "2026-12-03T18:08:08.432354+00:00",
+    "type": "VERKOOP",
+    "munt": "HBAR-EUR",
+    "aantal": 4104.541649681988,
+    "aankoopkoers": 0.048605,
+    "verkoopkoers": 0.046306,
+    "opbrengst_eur": 189.59,
+    "kosten_eur": 0.48,
+    "resultaat_eur": -10.41,
+    "reden": "Verliesgrens bereikt"
+  },
+  {
+    "datum": "2026-12-03T18:08:08.434123+00:00",
+    "type": "VERKOOP",
+    "munt": "FET-EUR",
+    "aantal": 1749.0903636927321,
+    "aankoopkoers": 0.11406,
+    "verkoopkoers": 0.10855,
+    "opbrengst_eur": 189.39,
+    "kosten_eur": 0.47,
+    "resultaat_eur": -10.61,
+    "reden": "Verliesgrens bereikt"
+  },
+  {
+    "datum": "2026-12-03T18:08:08.435888+00:00",
+    "type": "AANKOOP",
+    "munt": "INJ-EUR",
+    "aantal": 34.744208791848315,
+    "aankoopkoers": 5.742,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
   }
 ]

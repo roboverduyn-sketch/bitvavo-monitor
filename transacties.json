@@ -1030,5 +1030,14 @@
     "aankoopkoers": 21.0726,
     "bedrag_eur": 200.0,
     "kosten_eur": 0.5
+  },
+  {
+    "datum": "2026-12-04T19:57:34.997864+00:00",
+    "type": "AANKOOP",
+    "munt": "PARTI-EUR",
+    "aantal": 7232.761007968424,
+    "aankoopkoers": 0.027583,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
   }
 ]

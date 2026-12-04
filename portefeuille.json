@@ -1,5 +1,12 @@
 {
-  "cash": 4824.850711792797,
-  "positions": {},
-  "alerts": {}
+  "cash": 4624.850711792797,
+  "positions": {
+    "VVV-EUR": {
+      "buy_price": 21.0726,
+      "amount": 9.467329464935178
+    }
+  },
+  "alerts": {
+    "VVV-EUR": true
+  }
 }

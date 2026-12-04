@@ -985,5 +985,17 @@
     "aankoopkoers": 0.76,
     "bedrag_eur": 200.0,
     "kosten_eur": 0.5
+  },
+  {
+    "datum": "2026-12-04T15:19:47.555192+00:00",
+    "type": "VERKOOP",
+    "munt": "TRUMP-EUR",
+    "aantal": 262.501640635254,
+    "aankoopkoers": 0.76,
+    "verkoopkoers": 0.7324,
+    "opbrengst_eur": 191.78,
+    "kosten_eur": 0.48,
+    "resultaat_eur": -8.22,
+    "reden": "Verliesgrens bereikt"
   }
 ]

@@ -1069,5 +1069,17 @@
     "aankoopkoers": 0.09963,
     "bedrag_eur": 200.0,
     "kosten_eur": 0.5
+  },
+  {
+    "datum": "2026-12-04T21:59:28.416110+00:00",
+    "type": "VERKOOP",
+    "munt": "ARB-EUR",
+    "aantal": 1757.4105609830253,
+    "aankoopkoers": 0.11352,
+    "verkoopkoers": 0.11028,
+    "opbrengst_eur": 193.32,
+    "kosten_eur": 0.48,
+    "resultaat_eur": -6.68,
+    "reden": "Verliesgrens bereikt"
   }
 ]

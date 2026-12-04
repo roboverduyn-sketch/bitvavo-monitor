@@ -1,17 +1,5 @@
 {
-  "cash": 4410.776503765394,
-  "positions": {
-    "VVV-EUR": {
-      "buy_price": 21.0726,
-      "amount": 9.467329464935178
-    },
-    "MMT-EUR": {
-      "buy_price": 0.09963,
-      "amount": 2002.4214281119444
-    }
-  },
-  "alerts": {
-    "VVV-EUR": true,
-    "MMT-EUR": true
-  }
+  "cash": 4773.999444842264,
+  "positions": {},
+  "alerts": {}
 }

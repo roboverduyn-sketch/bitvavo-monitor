@@ -1081,5 +1081,29 @@
     "kosten_eur": 0.48,
     "resultaat_eur": -6.68,
     "reden": "Verliesgrens bereikt"
+  },
+  {
+    "datum": "2026-12-04T23:03:34.406008+00:00",
+    "type": "VERKOOP",
+    "munt": "VVV-EUR",
+    "aantal": 9.467329464935178,
+    "aankoopkoers": 21.0726,
+    "verkoopkoers": 19.494,
+    "opbrengst_eur": 184.09,
+    "kosten_eur": 0.46,
+    "resultaat_eur": -15.91,
+    "reden": "Verliesgrens bereikt"
+  },
+  {
+    "datum": "2026-12-04T23:03:34.407629+00:00",
+    "type": "VERKOOP",
+    "munt": "MMT-EUR",
+    "aantal": 2002.4214281119444,
+    "aankoopkoers": 0.09963,
+    "verkoopkoers": 0.08968,
+    "opbrengst_eur": 179.13,
+    "kosten_eur": 0.45,
+    "resultaat_eur": -20.87,
+    "reden": "Verliesgrens bereikt"
   }
 ]

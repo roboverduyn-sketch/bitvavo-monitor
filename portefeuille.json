@@ -1,12 +1,5 @@
 {
-  "cash": 4634.204104695076,
-  "positions": {
-    "INJ-EUR": {
-      "buy_price": 5.742,
-      "amount": 34.744208791848315
-    }
-  },
-  "alerts": {
-    "INJ-EUR": true
-  }
+  "cash": 4824.850711792797,
+  "positions": {},
+  "alerts": {}
 }

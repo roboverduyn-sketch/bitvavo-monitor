@@ -1009,5 +1009,17 @@
     "kosten_eur": 0.48,
     "resultaat_eur": -7.65,
     "reden": "Verliesgrens bereikt"
+  },
+  {
+    "datum": "2026-12-04T18:56:25.710135+00:00",
+    "type": "VERKOOP",
+    "munt": "INJ-EUR",
+    "aantal": 34.744208791848315,
+    "aankoopkoers": 5.742,
+    "verkoopkoers": 5.5009,
+    "opbrengst_eur": 190.65,
+    "kosten_eur": 0.48,
+    "resultaat_eur": -9.35,
+    "reden": "Verliesgrens bereikt"
   }
 ]

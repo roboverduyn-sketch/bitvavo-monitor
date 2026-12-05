@@ -1,12 +1,12 @@
 {
-  "cash": 4552.161818110747,
+  "cash": 4545.5105843602205,
   "positions": {
-    "EUL-EUR": {
-      "buy_price": 0.73072,
-      "amount": 273.0200991936625
+    "MERL-EUR": {
+      "buy_price": 0.025543,
+      "amount": 7810.407817515289
     }
   },
   "alerts": {
-    "EUL-EUR": true
+    "MERL-EUR": true
   }
 }

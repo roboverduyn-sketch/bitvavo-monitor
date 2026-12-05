@@ -1156,5 +1156,26 @@
     "kosten_eur": 0.46,
     "resultaat_eur": -14.9,
     "reden": "Verliesgrens bereikt"
+  },
+  {
+    "datum": "2026-12-05T16:58:43.020383+00:00",
+    "type": "VERKOOP",
+    "munt": "EUL-EUR",
+    "aantal": 273.0200991936625,
+    "aankoopkoers": 0.73072,
+    "verkoopkoers": 0.70996,
+    "opbrengst_eur": 193.35,
+    "kosten_eur": 0.48,
+    "resultaat_eur": -6.65,
+    "reden": "Verliesgrens bereikt"
+  },
+  {
+    "datum": "2026-12-05T16:58:43.021587+00:00",
+    "type": "AANKOOP",
+    "munt": "MERL-EUR",
+    "aantal": 7810.407817515289,
+    "aankoopkoers": 0.025543,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
   }
 ]

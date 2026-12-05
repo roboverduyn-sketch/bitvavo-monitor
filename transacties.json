@@ -1105,5 +1105,14 @@
     "kosten_eur": 0.45,
     "resultaat_eur": -20.87,
     "reden": "Verliesgrens bereikt"
+  },
+  {
+    "datum": "2026-12-05T10:03:36.826429+00:00",
+    "type": "AANKOOP",
+    "munt": "VVV-EUR",
+    "aantal": 9.579891807096905,
+    "aankoopkoers": 20.825,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
   }
 ]

@@ -1195,5 +1195,26 @@
     "aankoopkoers": 0.027719,
     "bedrag_eur": 200.0,
     "kosten_eur": 0.5
+  },
+  {
+    "datum": "2026-12-06T05:14:39.803625+00:00",
+    "type": "VERKOOP",
+    "munt": "MERL-EUR",
+    "aantal": 7810.407817515289,
+    "aankoopkoers": 0.025543,
+    "verkoopkoers": 0.023531,
+    "opbrengst_eur": 183.33,
+    "kosten_eur": 0.46,
+    "resultaat_eur": -16.67,
+    "reden": "Verliesgrens bereikt"
+  },
+  {
+    "datum": "2026-12-06T05:14:39.804818+00:00",
+    "type": "AANKOOP",
+    "munt": "SQD-EUR",
+    "aantal": 18778.35531652796,
+    "aankoopkoers": 0.010624,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
   }
 ]

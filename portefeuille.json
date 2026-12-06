@@ -1,5 +1,5 @@
 {
-  "cash": 4152.128986898184,
+  "cash": 4143.390314184832,
   "positions": {
     "SEI-EUR": {
       "buy_price": 0.027719,
@@ -9,14 +9,14 @@
       "buy_price": 0.010624,
       "amount": 18778.35531652796
     },
-    "FET-EUR": {
-      "buy_price": 0.09126,
-      "amount": 2186.0754644180697
+    "LTC-EUR": {
+      "buy_price": 31.549,
+      "amount": 6.323536304884245
     }
   },
   "alerts": {
     "SEI-EUR": true,
     "SQD-EUR": true,
-    "FET-EUR": true
+    "LTC-EUR": true
   }
 }

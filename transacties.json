@@ -1237,5 +1237,26 @@
     "aankoopkoers": 0.09126,
     "bedrag_eur": 200.0,
     "kosten_eur": 0.5
+  },
+  {
+    "datum": "2026-12-06T22:55:50.273870+00:00",
+    "type": "VERKOOP",
+    "munt": "FET-EUR",
+    "aantal": 2186.0754644180697,
+    "aankoopkoers": 0.09126,
+    "verkoopkoers": 0.08771,
+    "opbrengst_eur": 191.26,
+    "kosten_eur": 0.48,
+    "resultaat_eur": -8.74,
+    "reden": "Verliesgrens bereikt"
+  },
+  {
+    "datum": "2026-12-06T22:55:50.275553+00:00",
+    "type": "AANKOOP",
+    "munt": "LTC-EUR",
+    "aantal": 6.323536304884245,
+    "aankoopkoers": 31.549,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
   }
 ]

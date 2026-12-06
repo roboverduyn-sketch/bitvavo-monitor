@@ -1,5 +1,5 @@
 {
-  "cash": 4345.5105843602205,
+  "cash": 4145.5105843602205,
   "positions": {
     "MERL-EUR": {
       "buy_price": 0.025543,
@@ -8,10 +8,15 @@
     "JUP-EUR": {
       "buy_price": 0.17894,
       "amount": 1114.905816937482
+    },
+    "SEI-EUR": {
+      "buy_price": 0.027719,
+      "amount": 7197.274320242182
     }
   },
   "alerts": {
     "MERL-EUR": true,
-    "JUP-EUR": true
+    "JUP-EUR": true,
+    "SEI-EUR": true
   }
 }

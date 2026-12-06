@@ -1186,5 +1186,14 @@
     "aankoopkoers": 0.17894,
     "bedrag_eur": 200.0,
     "kosten_eur": 0.5
+  },
+  {
+    "datum": "2026-12-06T04:07:02.818626+00:00",
+    "type": "AANKOOP",
+    "munt": "SEI-EUR",
+    "aantal": 7197.274320242182,
+    "aankoopkoers": 0.027719,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
   }
 ]

@@ -1216,5 +1216,26 @@
     "aankoopkoers": 0.010624,
     "bedrag_eur": 200.0,
     "kosten_eur": 0.5
+  },
+  {
+    "datum": "2026-12-06T16:57:28.178933+00:00",
+    "type": "VERKOOP",
+    "munt": "JUP-EUR",
+    "aantal": 1114.905816937482,
+    "aankoopkoers": 0.17894,
+    "verkoopkoers": 0.20078,
+    "opbrengst_eur": 223.29,
+    "kosten_eur": 0.56,
+    "resultaat_eur": 23.29,
+    "reden": "Winstdoel bereikt"
+  },
+  {
+    "datum": "2026-12-06T16:57:28.180251+00:00",
+    "type": "AANKOOP",
+    "munt": "FET-EUR",
+    "aantal": 2186.0754644180697,
+    "aankoopkoers": 0.09126,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
   }
 ]

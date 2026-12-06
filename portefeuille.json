@@ -1,10 +1,6 @@
 {
-  "cash": 4128.837823948288,
+  "cash": 4152.128986898184,
   "positions": {
-    "JUP-EUR": {
-      "buy_price": 0.17894,
-      "amount": 1114.905816937482
-    },
     "SEI-EUR": {
       "buy_price": 0.027719,
       "amount": 7197.274320242182
@@ -12,11 +8,15 @@
     "SQD-EUR": {
       "buy_price": 0.010624,
       "amount": 18778.35531652796
+    },
+    "FET-EUR": {
+      "buy_price": 0.09126,
+      "amount": 2186.0754644180697
     }
   },
   "alerts": {
-    "JUP-EUR": true,
     "SEI-EUR": true,
-    "SQD-EUR": true
+    "SQD-EUR": true,
+    "FET-EUR": true
   }
 }

@@ -1177,5 +1177,14 @@
     "aankoopkoers": 0.025543,
     "bedrag_eur": 200.0,
     "kosten_eur": 0.5
+  },
+  {
+    "datum": "2026-12-06T01:23:07.128713+00:00",
+    "type": "AANKOOP",
+    "munt": "JUP-EUR",
+    "aantal": 1114.905816937482,
+    "aankoopkoers": 0.17894,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
   }
 ]

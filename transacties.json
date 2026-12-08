@@ -1258,5 +1258,26 @@
     "aankoopkoers": 31.549,
     "bedrag_eur": 200.0,
     "kosten_eur": 0.5
+  },
+  {
+    "datum": "2026-12-08T12:14:27.721835+00:00",
+    "type": "VERKOOP",
+    "munt": "SQD-EUR",
+    "aantal": 18778.35531652796,
+    "aankoopkoers": 0.010624,
+    "verkoopkoers": 0.011758,
+    "opbrengst_eur": 220.24,
+    "kosten_eur": 0.55,
+    "resultaat_eur": 20.24,
+    "reden": "Winstdoel bereikt"
+  },
+  {
+    "datum": "2026-12-08T12:14:27.723528+00:00",
+    "type": "AANKOOP",
+    "munt": "PUMP-EUR",
+    "aantal": 87550.46600377103,
+    "aankoopkoers": 0.0022787,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
   }
 ]

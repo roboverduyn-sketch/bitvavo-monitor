@@ -1300,5 +1300,26 @@
     "aankoopkoers": 0.026003,
     "bedrag_eur": 200.0,
     "kosten_eur": 0.5
+  },
+  {
+    "datum": "2026-12-08T16:27:05.337973+00:00",
+    "type": "VERKOOP",
+    "munt": "KAS-EUR",
+    "aantal": 7672.239621689538,
+    "aankoopkoers": 0.026003,
+    "verkoopkoers": 0.025197,
+    "opbrengst_eur": 192.83,
+    "kosten_eur": 0.48,
+    "resultaat_eur": -7.17,
+    "reden": "Verliesgrens bereikt"
+  },
+  {
+    "datum": "2026-12-08T16:27:05.339246+00:00",
+    "type": "AANKOOP",
+    "munt": "HEI-EUR",
+    "aantal": 3400.2803191095077,
+    "aankoopkoers": 0.058672,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
   }
 ]

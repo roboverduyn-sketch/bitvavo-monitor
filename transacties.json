@@ -1321,5 +1321,26 @@
     "aankoopkoers": 0.058672,
     "bedrag_eur": 200.0,
     "kosten_eur": 0.5
+  },
+  {
+    "datum": "2026-12-08T22:05:29.529766+00:00",
+    "type": "VERKOOP",
+    "munt": "HEI-EUR",
+    "aantal": 3400.2803191095077,
+    "aankoopkoers": 0.058672,
+    "verkoopkoers": 0.055625,
+    "opbrengst_eur": 188.67,
+    "kosten_eur": 0.47,
+    "resultaat_eur": -11.33,
+    "reden": "Verliesgrens bereikt"
+  },
+  {
+    "datum": "2026-12-08T22:05:29.531605+00:00",
+    "type": "AANKOOP",
+    "munt": "ICNT-EUR",
+    "aantal": 778.4199417955948,
+    "aankoopkoers": 0.25629,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
   }
 ]

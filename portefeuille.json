@@ -1,5 +1,5 @@
 {
-  "cash": 4163.6342262420385,
+  "cash": 4153.519302028458,
   "positions": {
     "SEI-EUR": {
       "buy_price": 0.027719,
@@ -9,14 +9,14 @@
       "buy_price": 31.549,
       "amount": 6.323536304884245
     },
-    "PUMP-EUR": {
-      "buy_price": 0.0022787,
-      "amount": 87550.46600377103
+    "KAS-EUR": {
+      "buy_price": 0.026003,
+      "amount": 7672.239621689538
     }
   },
   "alerts": {
     "SEI-EUR": true,
     "LTC-EUR": true,
-    "PUMP-EUR": true
+    "KAS-EUR": true
   }
 }

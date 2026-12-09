@@ -1342,5 +1342,17 @@
     "aankoopkoers": 0.25629,
     "bedrag_eur": 200.0,
     "kosten_eur": 0.5
+  },
+  {
+    "datum": "2026-12-09T05:46:20.087404+00:00",
+    "type": "VERKOOP",
+    "munt": "ICNT-EUR",
+    "aantal": 778.4199417955948,
+    "aankoopkoers": 0.25629,
+    "verkoopkoers": 0.2435,
+    "opbrengst_eur": 189.07,
+    "kosten_eur": 0.47,
+    "resultaat_eur": -10.93,
+    "reden": "Verliesgrens bereikt"
   }
 ]

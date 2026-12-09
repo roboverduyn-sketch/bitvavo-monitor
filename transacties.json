@@ -1354,5 +1354,14 @@
     "kosten_eur": 0.47,
     "resultaat_eur": -10.93,
     "reden": "Verliesgrens bereikt"
+  },
+  {
+    "datum": "2026-12-09T07:59:04.523311+00:00",
+    "type": "AANKOOP",
+    "munt": "HYPE-EUR",
+    "aantal": 3.5772143963204774,
+    "aankoopkoers": 55.77,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
   }
 ]

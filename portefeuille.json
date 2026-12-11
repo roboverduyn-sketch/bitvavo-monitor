@@ -1,5 +1,5 @@
 {
-  "cash": 4131.249012114022,
+  "cash": 4122.830121742447,
   "positions": {
     "DIA-EUR": {
       "buy_price": 0.09419,
@@ -9,14 +9,14 @@
       "buy_price": 0.10289,
       "amount": 1938.976060674439
     },
-    "HEI-EUR": {
-      "buy_price": 0.040383,
-      "amount": 4940.228484332343
+    "BCH-EUR": {
+      "buy_price": 174.71,
+      "amount": 1.1418994155045106
     }
   },
   "alerts": {
     "DIA-EUR": true,
     "MMT-EUR": true,
-    "HEI-EUR": true
+    "BCH-EUR": true
   }
 }

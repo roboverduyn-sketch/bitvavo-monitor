@@ -1396,5 +1396,14 @@
     "aankoopkoers": 0.09419,
     "bedrag_eur": 200.0,
     "kosten_eur": 0.5
+  },
+  {
+    "datum": "2026-12-11T09:57:58.954777+00:00",
+    "type": "AANKOOP",
+    "munt": "MMT-EUR",
+    "aantal": 1938.976060674439,
+    "aankoopkoers": 0.10289,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "cash": 4310.238857226114,
+  "cash": 4110.238857226114,
   "positions": {
     "LTC-EUR": {
       "buy_price": 31.549,
@@ -8,10 +8,15 @@
     "DIA-EUR": {
       "buy_price": 0.09419,
       "amount": 2118.0724799107447
+    },
+    "MMT-EUR": {
+      "buy_price": 0.10289,
+      "amount": 1938.976060674439
     }
   },
   "alerts": {
     "LTC-EUR": true,
-    "DIA-EUR": true
+    "DIA-EUR": true,
+    "MMT-EUR": true
   }
 }

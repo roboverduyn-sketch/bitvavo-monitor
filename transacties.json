@@ -1363,5 +1363,38 @@
     "aankoopkoers": 55.77,
     "bedrag_eur": 200.0,
     "kosten_eur": 0.5
+  },
+  {
+    "datum": "2026-12-11T07:58:41.643525+00:00",
+    "type": "VERKOOP",
+    "munt": "SEI-EUR",
+    "aantal": 7197.274320242182,
+    "aankoopkoers": 0.027719,
+    "verkoopkoers": 0.026853,
+    "opbrengst_eur": 192.79,
+    "kosten_eur": 0.48,
+    "resultaat_eur": -7.21,
+    "reden": "Verliesgrens bereikt"
+  },
+  {
+    "datum": "2026-12-11T07:58:41.644702+00:00",
+    "type": "VERKOOP",
+    "munt": "HYPE-EUR",
+    "aantal": 3.5772143963204774,
+    "aankoopkoers": 55.77,
+    "verkoopkoers": 54.189,
+    "opbrengst_eur": 193.36,
+    "kosten_eur": 0.48,
+    "resultaat_eur": -6.64,
+    "reden": "Verliesgrens bereikt"
+  },
+  {
+    "datum": "2026-12-11T07:58:41.645842+00:00",
+    "type": "AANKOOP",
+    "munt": "DIA-EUR",
+    "aantal": 2118.0724799107447,
+    "aankoopkoers": 0.09419,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
   }
 ]

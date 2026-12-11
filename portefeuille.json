@@ -1,22 +1,17 @@
 {
-  "cash": 4124.0925641780495,
+  "cash": 4310.238857226114,
   "positions": {
-    "SEI-EUR": {
-      "buy_price": 0.027719,
-      "amount": 7197.274320242182
-    },
     "LTC-EUR": {
       "buy_price": 31.549,
       "amount": 6.323536304884245
     },
-    "HYPE-EUR": {
-      "buy_price": 55.77,
-      "amount": 3.5772143963204774
+    "DIA-EUR": {
+      "buy_price": 0.09419,
+      "amount": 2118.0724799107447
     }
   },
   "alerts": {
-    "SEI-EUR": true,
     "LTC-EUR": true,
-    "HYPE-EUR": true
+    "DIA-EUR": true
   }
 }

@@ -1,17 +1,17 @@
 {
-  "cash": 4316.12693607749,
+  "cash": 4309.445596954917,
   "positions": {
     "DIA-EUR": {
       "buy_price": 0.09419,
       "amount": 2118.0724799107447
     },
-    "BCH-EUR": {
-      "buy_price": 174.71,
-      "amount": 1.1418994155045106
+    "KAIA-EUR": {
+      "buy_price": 0.024753,
+      "amount": 8059.67950885925
     }
   },
   "alerts": {
     "DIA-EUR": true,
-    "BCH-EUR": true
+    "KAIA-EUR": true
   }
 }

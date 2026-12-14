@@ -1459,5 +1459,26 @@
     "kosten_eur": 0.48,
     "resultaat_eur": -6.7,
     "reden": "Verliesgrens bereikt"
+  },
+  {
+    "datum": "2026-12-14T22:19:16.395583+00:00",
+    "type": "VERKOOP",
+    "munt": "BCH-EUR",
+    "aantal": 1.1418994155045106,
+    "aankoopkoers": 174.71,
+    "verkoopkoers": 169.72,
+    "opbrengst_eur": 193.32,
+    "kosten_eur": 0.48,
+    "resultaat_eur": -6.68,
+    "reden": "Verliesgrens bereikt"
+  },
+  {
+    "datum": "2026-12-14T22:19:16.397555+00:00",
+    "type": "AANKOOP",
+    "munt": "KAIA-EUR",
+    "aantal": 8059.67950885925,
+    "aankoopkoers": 0.024753,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
   }
 ]

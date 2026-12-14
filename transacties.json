@@ -1447,5 +1447,17 @@
     "aankoopkoers": 174.71,
     "bedrag_eur": 200.0,
     "kosten_eur": 0.5
+  },
+  {
+    "datum": "2026-12-14T19:14:41.126840+00:00",
+    "type": "VERKOOP",
+    "munt": "MMT-EUR",
+    "aantal": 1938.976060674439,
+    "aankoopkoers": 0.10289,
+    "verkoopkoers": 0.09994,
+    "opbrengst_eur": 193.3,
+    "kosten_eur": 0.48,
+    "resultaat_eur": -6.7,
+    "reden": "Verliesgrens bereikt"
   }
 ]

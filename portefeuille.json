@@ -1,12 +1,5 @@
 {
-  "cash": 4493.896129284211,
-  "positions": {
-    "AXL-EUR": {
-      "buy_price": 0.023389,
-      "amount": 8529.70400114554
-    }
-  },
-  "alerts": {
-    "AXL-EUR": true
-  }
+  "cash": 4683.667031030657,
+  "positions": {},
+  "alerts": {}
 }

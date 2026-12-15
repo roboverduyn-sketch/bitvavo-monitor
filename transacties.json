@@ -1513,5 +1513,17 @@
     "kosten_eur": 0.48,
     "resultaat_eur": -8.53,
     "reden": "Verliesgrens bereikt"
+  },
+  {
+    "datum": "2026-12-15T04:47:00.791293+00:00",
+    "type": "VERKOOP",
+    "munt": "AXL-EUR",
+    "aantal": 8529.70400114554,
+    "aankoopkoers": 0.023389,
+    "verkoopkoers": 0.022304,
+    "opbrengst_eur": 189.77,
+    "kosten_eur": 0.48,
+    "resultaat_eur": -10.23,
+    "reden": "Verliesgrens bereikt"
   }
 ]

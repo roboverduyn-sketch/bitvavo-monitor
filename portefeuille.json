@@ -1,5 +1,5 @@
 {
-  "cash": 4309.445596954917,
+  "cash": 4109.445596954917,
   "positions": {
     "DIA-EUR": {
       "buy_price": 0.09419,
@@ -8,10 +8,15 @@
     "KAIA-EUR": {
       "buy_price": 0.024753,
       "amount": 8059.67950885925
+    },
+    "AXL-EUR": {
+      "buy_price": 0.023389,
+      "amount": 8529.70400114554
     }
   },
   "alerts": {
     "DIA-EUR": true,
-    "KAIA-EUR": true
+    "KAIA-EUR": true,
+    "AXL-EUR": true
   }
 }

@@ -1480,5 +1480,14 @@
     "aankoopkoers": 0.024753,
     "bedrag_eur": 200.0,
     "kosten_eur": 0.5
+  },
+  {
+    "datum": "2026-12-15T00:20:46.256201+00:00",
+    "type": "AANKOOP",
+    "munt": "AXL-EUR",
+    "aantal": 8529.70400114554,
+    "aankoopkoers": 0.023389,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
   }
 ]

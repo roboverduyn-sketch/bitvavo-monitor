@@ -1,5 +1,12 @@
 {
-  "cash": 4683.667031030657,
-  "positions": {},
-  "alerts": {}
+  "cash": 4483.667031030657,
+  "positions": {
+    "TRUST-EUR": {
+      "buy_price": 0.07691,
+      "amount": 2593.9571821972827
+    }
+  },
+  "alerts": {
+    "TRUST-EUR": true
+  }
 }

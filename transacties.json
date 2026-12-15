@@ -1525,5 +1525,14 @@
     "kosten_eur": 0.48,
     "resultaat_eur": -10.23,
     "reden": "Verliesgrens bereikt"
+  },
+  {
+    "datum": "2026-12-15T06:48:23.692062+00:00",
+    "type": "AANKOOP",
+    "munt": "TRUST-EUR",
+    "aantal": 2593.9571821972827,
+    "aankoopkoers": 0.07691,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
   }
 ]

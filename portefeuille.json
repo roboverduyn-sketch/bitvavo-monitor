@@ -1,5 +1,5 @@
 {
-  "cash": 4095.5569643750714,
+  "cash": 4087.417000332225,
   "positions": {
     "USELESS-EUR": {
       "buy_price": 0.075999,
@@ -9,14 +9,14 @@
       "buy_price": 0.093193,
       "amount": 2140.732103084921
     },
-    "CHILLGUY-EUR": {
-      "buy_price": 0.0065169,
-      "amount": 30612.9059649209
+    "LSK-EUR": {
+      "buy_price": 0.11156,
+      "amount": 1788.2865443061403
     }
   },
   "alerts": {
     "USELESS-EUR": true,
     "ALGO-EUR": true,
-    "CHILLGUY-EUR": true
+    "LSK-EUR": true
   }
 }

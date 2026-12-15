@@ -1615,5 +1615,26 @@
     "aankoopkoers": 0.0065169,
     "bedrag_eur": 200.0,
     "kosten_eur": 0.5
+  },
+  {
+    "datum": "2026-12-15T18:28:27.980318+00:00",
+    "type": "VERKOOP",
+    "munt": "CHILLGUY-EUR",
+    "aantal": 30612.9059649209,
+    "aankoopkoers": 0.0065169,
+    "verkoopkoers": 0.006283,
+    "opbrengst_eur": 191.86,
+    "kosten_eur": 0.48,
+    "resultaat_eur": -8.14,
+    "reden": "Verliesgrens bereikt"
+  },
+  {
+    "datum": "2026-12-15T18:28:27.982601+00:00",
+    "type": "AANKOOP",
+    "munt": "LSK-EUR",
+    "aantal": 1788.2865443061403,
+    "aankoopkoers": 0.11156,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
   }
 ]

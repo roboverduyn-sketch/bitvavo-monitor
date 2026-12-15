@@ -1564,5 +1564,35 @@
     "aankoopkoers": 0.075999,
     "bedrag_eur": 200.0,
     "kosten_eur": 0.5
+  },
+  {
+    "datum": "2026-12-15T12:41:24.025789+00:00",
+    "type": "VERKOOP",
+    "munt": "STRK-EUR",
+    "aantal": 5109.782723735189,
+    "aankoopkoers": 0.039043,
+    "verkoopkoers": 0.045152,
+    "opbrengst_eur": 230.14,
+    "kosten_eur": 0.58,
+    "resultaat_eur": 30.14,
+    "reden": "Winstdoel bereikt"
+  },
+  {
+    "datum": "2026-12-15T12:41:24.027452+00:00",
+    "type": "AANKOOP",
+    "munt": "ALGO-EUR",
+    "aantal": 2140.732103084921,
+    "aankoopkoers": 0.093193,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
+  },
+  {
+    "datum": "2026-12-15T12:41:24.029109+00:00",
+    "type": "AANKOOP",
+    "munt": "ENA-EUR",
+    "aantal": 2027.4516959633438,
+    "aankoopkoers": 0.0984,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
   }
 ]

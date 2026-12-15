@@ -1,17 +1,22 @@
 {
-  "cash": 4276.0611205695195,
+  "cash": 4106.201237837756,
   "positions": {
-    "STRK-EUR": {
-      "buy_price": 0.039043,
-      "amount": 5109.782723735189
-    },
     "USELESS-EUR": {
       "buy_price": 0.075999,
       "amount": 2625.0509464965726
+    },
+    "ALGO-EUR": {
+      "buy_price": 0.093193,
+      "amount": 2140.732103084921
+    },
+    "ENA-EUR": {
+      "buy_price": 0.0984,
+      "amount": 2027.4516959633438
     }
   },
   "alerts": {
-    "STRK-EUR": true,
-    "USELESS-EUR": true
+    "USELESS-EUR": true,
+    "ALGO-EUR": true,
+    "ENA-EUR": true
   }
 }

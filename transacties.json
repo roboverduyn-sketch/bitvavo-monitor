@@ -1489,5 +1489,29 @@
     "aankoopkoers": 0.023389,
     "bedrag_eur": 200.0,
     "kosten_eur": 0.5
+  },
+  {
+    "datum": "2026-12-15T02:53:30.405330+00:00",
+    "type": "VERKOOP",
+    "munt": "DIA-EUR",
+    "aantal": 2118.0724799107447,
+    "aankoopkoers": 0.09419,
+    "verkoopkoers": 0.09134,
+    "opbrengst_eur": 192.98,
+    "kosten_eur": 0.48,
+    "resultaat_eur": -7.02,
+    "reden": "Verliesgrens bereikt"
+  },
+  {
+    "datum": "2026-12-15T02:53:30.407328+00:00",
+    "type": "VERKOOP",
+    "munt": "KAIA-EUR",
+    "aantal": 8059.67950885925,
+    "aankoopkoers": 0.024753,
+    "verkoopkoers": 0.023816,
+    "opbrengst_eur": 191.47,
+    "kosten_eur": 0.48,
+    "resultaat_eur": -8.53,
+    "reden": "Verliesgrens bereikt"
   }
 ]

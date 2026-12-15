@@ -1546,5 +1546,23 @@
     "kosten_eur": 0.48,
     "resultaat_eur": -7.61,
     "reden": "Verliesgrens bereikt"
+  },
+  {
+    "datum": "2026-12-15T10:54:27.401367+00:00",
+    "type": "AANKOOP",
+    "munt": "STRK-EUR",
+    "aantal": 5109.782723735189,
+    "aankoopkoers": 0.039043,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
+  },
+  {
+    "datum": "2026-12-15T10:54:27.402722+00:00",
+    "type": "AANKOOP",
+    "munt": "USELESS-EUR",
+    "aantal": 2625.0509464965726,
+    "aankoopkoers": 0.075999,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
   }
 ]

@@ -1606,5 +1606,14 @@
     "kosten_eur": 0.47,
     "resultaat_eur": -10.64,
     "reden": "Verliesgrens bereikt"
+  },
+  {
+    "datum": "2026-12-15T16:47:37.684302+00:00",
+    "type": "AANKOOP",
+    "munt": "CHILLGUY-EUR",
+    "aantal": 30612.9059649209,
+    "aankoopkoers": 0.0065169,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
   }
 ]

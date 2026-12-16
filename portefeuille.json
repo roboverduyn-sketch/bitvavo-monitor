@@ -1,5 +1,5 @@
 {
-  "cash": 4037.4912867924204,
+  "cash": 4029.310036741499,
   "positions": {
     "PROM-EUR": {
       "buy_price": 4.302,
@@ -9,14 +9,14 @@
       "buy_price": 0.0965,
       "amount": 2067.3704340185805
     },
-    "WLD-EUR": {
-      "buy_price": 0.18671,
-      "amount": 1068.5086330822828
+    "ACT-EUR": {
+      "buy_price": 0.0072121,
+      "amount": 27662.01895187158
     }
   },
   "alerts": {
     "PROM-EUR": true,
     "WIF-EUR": true,
-    "WLD-EUR": true
+    "ACT-EUR": true
   }
 }

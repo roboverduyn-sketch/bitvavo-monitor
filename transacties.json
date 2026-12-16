@@ -1741,5 +1741,26 @@
     "aankoopkoers": 0.00581,
     "bedrag_eur": 200.0,
     "kosten_eur": 0.5
+  },
+  {
+    "datum": "2026-12-16T16:50:09.909667+00:00",
+    "type": "VERKOOP",
+    "munt": "WLFI-EUR",
+    "aantal": 34337.56400736541,
+    "aankoopkoers": 0.00581,
+    "verkoopkoers": 0.00566,
+    "opbrengst_eur": 193.86,
+    "kosten_eur": 0.49,
+    "resultaat_eur": -6.14,
+    "reden": "Verliesgrens bereikt"
+  },
+  {
+    "datum": "2026-12-16T16:50:09.911455+00:00",
+    "type": "AANKOOP",
+    "munt": "WIF-EUR",
+    "aantal": 2067.3704340185805,
+    "aankoopkoers": 0.0965,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
   }
 ]

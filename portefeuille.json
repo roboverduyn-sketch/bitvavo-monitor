@@ -1,5 +1,5 @@
 {
-  "cash": 4265.1583102000795,
+  "cash": 4065.1583102000795,
   "positions": {
     "USELESS-EUR": {
       "buy_price": 0.075999,
@@ -8,10 +8,15 @@
     "AVAX-EUR": {
       "buy_price": 5.2693,
       "amount": 37.861053058811045
+    },
+    "PROM-EUR": {
+      "buy_price": 4.302,
+      "amount": 46.37406947531219
     }
   },
   "alerts": {
     "USELESS-EUR": true,
-    "AVAX-EUR": true
+    "AVAX-EUR": true,
+    "PROM-EUR": true
   }
 }

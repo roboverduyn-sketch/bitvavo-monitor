@@ -1690,5 +1690,14 @@
     "aankoopkoers": 5.2693,
     "bedrag_eur": 200.0,
     "kosten_eur": 0.5
+  },
+  {
+    "datum": "2026-12-16T11:53:48.634041+00:00",
+    "type": "AANKOOP",
+    "munt": "PROM-EUR",
+    "aantal": 46.37406947531219,
+    "aankoopkoers": 4.302,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
   }
 ]

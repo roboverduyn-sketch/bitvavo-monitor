@@ -1,5 +1,5 @@
 {
-  "cash": 4058.8557466311076,
+  "cash": 4049.730074613467,
   "positions": {
     "AVAX-EUR": {
       "buy_price": 5.2693,
@@ -9,14 +9,14 @@
       "buy_price": 4.302,
       "amount": 46.37406947531219
     },
-    "ICNT-EUR": {
-      "buy_price": 0.42674,
-      "amount": 467.50069569947283
+    "WLFI-EUR": {
+      "buy_price": 0.00581,
+      "amount": 34337.56400736541
     }
   },
   "alerts": {
     "AVAX-EUR": true,
     "PROM-EUR": true,
-    "ICNT-EUR": true
+    "WLFI-EUR": true
   }
 }

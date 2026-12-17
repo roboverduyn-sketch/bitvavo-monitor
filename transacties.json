@@ -1804,5 +1804,26 @@
     "aankoopkoers": 0.0072121,
     "bedrag_eur": 200.0,
     "kosten_eur": 0.5
+  },
+  {
+    "datum": "2026-12-17T01:06:27.546123+00:00",
+    "type": "VERKOOP",
+    "munt": "PROM-EUR",
+    "aantal": 46.37406947531219,
+    "aankoopkoers": 4.302,
+    "verkoopkoers": 4.1192,
+    "opbrengst_eur": 190.55,
+    "kosten_eur": 0.48,
+    "resultaat_eur": -9.45,
+    "reden": "Verliesgrens bereikt"
+  },
+  {
+    "datum": "2026-12-17T01:06:27.548419+00:00",
+    "type": "AANKOOP",
+    "munt": "WLFI-EUR",
+    "aantal": 34161.17241143716,
+    "aankoopkoers": 0.00584,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
   }
 ]

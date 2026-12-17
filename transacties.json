@@ -1825,5 +1825,26 @@
     "aankoopkoers": 0.00584,
     "bedrag_eur": 200.0,
     "kosten_eur": 0.5
+  },
+  {
+    "datum": "2026-12-17T15:49:22.175316+00:00",
+    "type": "VERKOOP",
+    "munt": "WIF-EUR",
+    "aantal": 2067.3704340185805,
+    "aankoopkoers": 0.0965,
+    "verkoopkoers": 0.10689,
+    "opbrengst_eur": 220.43,
+    "kosten_eur": 0.55,
+    "resultaat_eur": 20.43,
+    "reden": "Winstdoel bereikt"
+  },
+  {
+    "datum": "2026-12-17T15:49:22.177812+00:00",
+    "type": "AANKOOP",
+    "munt": "KITE-EUR",
+    "aantal": 3542.28066198141,
+    "aankoopkoers": 0.05632,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
   }
 ]

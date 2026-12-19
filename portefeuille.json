@@ -1,22 +1,22 @@
 {
-  "cash": 4040.2853161847634,
+  "cash": 4062.4593331970273,
   "positions": {
     "ACT-EUR": {
       "buy_price": 0.0072121,
       "amount": 27662.01895187158
     },
-    "WLFI-EUR": {
-      "buy_price": 0.00584,
-      "amount": 34161.17241143716
-    },
     "KITE-EUR": {
       "buy_price": 0.05632,
       "amount": 3542.28066198141
+    },
+    "MON-EUR": {
+      "buy_price": 0.008379,
+      "amount": 23809.672619977686
     }
   },
   "alerts": {
     "ACT-EUR": true,
-    "WLFI-EUR": true,
-    "KITE-EUR": true
+    "KITE-EUR": true,
+    "MON-EUR": true
   }
 }

@@ -1867,5 +1867,26 @@
     "aankoopkoers": 0.008379,
     "bedrag_eur": 200.0,
     "kosten_eur": 0.5
+  },
+  {
+    "datum": "2026-12-19T16:45:42.686714+00:00",
+    "type": "VERKOOP",
+    "munt": "MON-EUR",
+    "aantal": 23809.672619977686,
+    "aankoopkoers": 0.008379,
+    "verkoopkoers": 0.008167,
+    "opbrengst_eur": 193.97,
+    "kosten_eur": 0.49,
+    "resultaat_eur": -6.03,
+    "reden": "Verliesgrens bereikt"
+  },
+  {
+    "datum": "2026-12-19T16:45:42.689276+00:00",
+    "type": "AANKOOP",
+    "munt": "BCH-EUR",
+    "aantal": 1.156059841703616,
+    "aankoopkoers": 172.57,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
   }
 ]

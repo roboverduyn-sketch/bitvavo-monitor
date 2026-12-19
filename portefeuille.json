@@ -1,22 +1,22 @@
 {
-  "cash": 4056.4267954936668,
+  "cash": 4077.230521264467,
   "positions": {
     "ACT-EUR": {
       "buy_price": 0.0072121,
       "amount": 27662.01895187158
     },
-    "KITE-EUR": {
-      "buy_price": 0.05632,
-      "amount": 3542.28066198141
-    },
     "BCH-EUR": {
       "buy_price": 172.57,
       "amount": 1.156059841703616
+    },
+    "ADA-EUR": {
+      "buy_price": 0.12395,
+      "amount": 1609.5300272915936
     }
   },
   "alerts": {
     "ACT-EUR": true,
-    "KITE-EUR": true,
-    "BCH-EUR": true
+    "BCH-EUR": true,
+    "ADA-EUR": true
   }
 }

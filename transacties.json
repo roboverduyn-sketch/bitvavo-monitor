@@ -1942,5 +1942,14 @@
     "kosten_eur": 0.55,
     "resultaat_eur": 21.4,
     "reden": "Winstdoel bereikt"
+  },
+  {
+    "datum": "2026-12-20T21:00:10.764927+00:00",
+    "type": "AANKOOP",
+    "munt": "DODO-EUR",
+    "aantal": 4883.631903326554,
+    "aankoopkoers": 0.040851,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
   }
 ]

@@ -1930,5 +1930,17 @@
     "aankoopkoers": 0.044539,
     "bedrag_eur": 200.0,
     "kosten_eur": 0.5
+  },
+  {
+    "datum": "2026-12-20T18:54:49.539833+00:00",
+    "type": "VERKOOP",
+    "munt": "STRK-EUR",
+    "aantal": 4479.248453777432,
+    "aankoopkoers": 0.044539,
+    "verkoopkoers": 0.049552,
+    "opbrengst_eur": 221.4,
+    "kosten_eur": 0.55,
+    "resultaat_eur": 21.4,
+    "reden": "Winstdoel bereikt"
   }
 ]

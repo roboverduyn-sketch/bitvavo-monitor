@@ -2005,5 +2005,35 @@
     "aankoopkoers": 0.0088833,
     "bedrag_eur": 200.0,
     "kosten_eur": 0.5
+  },
+  {
+    "datum": "2026-12-21T18:37:19.691907+00:00",
+    "type": "VERKOOP",
+    "munt": "RARE-EUR",
+    "aantal": 22458.010748572382,
+    "aankoopkoers": 0.0088833,
+    "verkoopkoers": 0.0083706,
+    "opbrengst_eur": 187.52,
+    "kosten_eur": 0.47,
+    "resultaat_eur": -12.48,
+    "reden": "Verliesgrens bereikt"
+  },
+  {
+    "datum": "2026-12-21T18:37:19.693718+00:00",
+    "type": "AANKOOP",
+    "munt": "HUMA-EUR",
+    "aantal": 42168.938254659275,
+    "aankoopkoers": 0.004731,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
+  },
+  {
+    "datum": "2026-12-21T18:37:19.695339+00:00",
+    "type": "AANKOOP",
+    "munt": "CFG-EUR",
+    "aantal": 3914.321951121177,
+    "aankoopkoers": 0.050967,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
   }
 ]

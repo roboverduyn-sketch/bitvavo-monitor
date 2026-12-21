@@ -1,22 +1,17 @@
 {
-  "cash": 4084.685163134687,
+  "cash": 4271.3206389912675,
   "positions": {
-    "BCH-EUR": {
-      "buy_price": 172.57,
-      "amount": 1.156059841703616
-    },
-    "ADA-EUR": {
-      "buy_price": 0.12395,
-      "amount": 1609.5300272915936
-    },
     "PHA-EUR": {
       "buy_price": 0.024354,
       "amount": 8191.724024094317
+    },
+    "RARE-EUR": {
+      "buy_price": 0.0088833,
+      "amount": 22458.010748572382
     }
   },
   "alerts": {
-    "BCH-EUR": true,
-    "ADA-EUR": true,
-    "PHA-EUR": true
+    "PHA-EUR": true,
+    "RARE-EUR": true
   }
 }

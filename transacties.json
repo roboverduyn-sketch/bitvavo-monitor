@@ -1972,5 +1972,38 @@
     "aankoopkoers": 0.024354,
     "bedrag_eur": 200.0,
     "kosten_eur": 0.5
+  },
+  {
+    "datum": "2026-12-21T08:51:11.005316+00:00",
+    "type": "VERKOOP",
+    "munt": "BCH-EUR",
+    "aantal": 1.156059841703616,
+    "aankoopkoers": 172.57,
+    "verkoopkoers": 167.5,
+    "opbrengst_eur": 193.16,
+    "kosten_eur": 0.48,
+    "resultaat_eur": -6.84,
+    "reden": "Verliesgrens bereikt"
+  },
+  {
+    "datum": "2026-12-21T08:51:11.007141+00:00",
+    "type": "VERKOOP",
+    "munt": "ADA-EUR",
+    "aantal": 1609.5300272915936,
+    "aankoopkoers": 0.12395,
+    "verkoopkoers": 0.12051,
+    "opbrengst_eur": 193.48,
+    "kosten_eur": 0.48,
+    "resultaat_eur": -6.52,
+    "reden": "Verliesgrens bereikt"
+  },
+  {
+    "datum": "2026-12-21T08:51:11.008850+00:00",
+    "type": "AANKOOP",
+    "munt": "RARE-EUR",
+    "aantal": 22458.010748572382,
+    "aankoopkoers": 0.0088833,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
   }
 ]

@@ -1951,5 +1951,26 @@
     "aankoopkoers": 0.040851,
     "bedrag_eur": 200.0,
     "kosten_eur": 0.5
+  },
+  {
+    "datum": "2026-12-21T01:35:55.947110+00:00",
+    "type": "VERKOOP",
+    "munt": "DODO-EUR",
+    "aantal": 4883.631903326554,
+    "aankoopkoers": 0.040851,
+    "verkoopkoers": 0.039816,
+    "opbrengst_eur": 193.96,
+    "kosten_eur": 0.49,
+    "resultaat_eur": -6.04,
+    "reden": "Verliesgrens bereikt"
+  },
+  {
+    "datum": "2026-12-21T01:35:55.949477+00:00",
+    "type": "AANKOOP",
+    "munt": "PHA-EUR",
+    "aantal": 8191.724024094317,
+    "aankoopkoers": 0.024354,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
   }
 ]

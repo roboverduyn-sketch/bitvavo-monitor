@@ -1,5 +1,5 @@
 {
-  "cash": 4090.724591991494,
+  "cash": 4084.685163134687,
   "positions": {
     "BCH-EUR": {
       "buy_price": 172.57,
@@ -9,14 +9,14 @@
       "buy_price": 0.12395,
       "amount": 1609.5300272915936
     },
-    "DODO-EUR": {
-      "buy_price": 0.040851,
-      "amount": 4883.631903326554
+    "PHA-EUR": {
+      "buy_price": 0.024354,
+      "amount": 8191.724024094317
     }
   },
   "alerts": {
     "BCH-EUR": true,
     "ADA-EUR": true,
-    "DODO-EUR": true
+    "PHA-EUR": true
   }
 }

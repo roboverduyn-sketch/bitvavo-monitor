@@ -2077,5 +2077,26 @@
     "aankoopkoers": 0.23159,
     "bedrag_eur": 200.0,
     "kosten_eur": 0.5
+  },
+  {
+    "datum": "2026-12-22T16:43:52.526273+00:00",
+    "type": "VERKOOP",
+    "munt": "WLD-EUR",
+    "aantal": 861.4415427384301,
+    "aankoopkoers": 0.23159,
+    "verkoopkoers": 0.22296,
+    "opbrengst_eur": 191.59,
+    "kosten_eur": 0.48,
+    "resultaat_eur": -8.41,
+    "reden": "Verliesgrens bereikt"
+  },
+  {
+    "datum": "2026-12-22T16:43:52.529009+00:00",
+    "type": "AANKOOP",
+    "munt": "CAP-EUR",
+    "aantal": 2180.7705000196,
+    "aankoopkoers": 0.091482,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
   }
 ]

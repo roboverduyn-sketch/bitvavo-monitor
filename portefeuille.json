@@ -1,5 +1,5 @@
 {
-  "cash": 4042.2499051324357,
+  "cash": 4033.8367439854737,
   "positions": {
     "PHA-EUR": {
       "buy_price": 0.024354,
@@ -9,14 +9,14 @@
       "buy_price": 0.004731,
       "amount": 42168.938254659275
     },
-    "WLD-EUR": {
-      "buy_price": 0.23159,
-      "amount": 861.4415427384301
+    "CAP-EUR": {
+      "buy_price": 0.091482,
+      "amount": 2180.7705000196
     }
   },
   "alerts": {
     "PHA-EUR": true,
     "HUMA-EUR": true,
-    "WLD-EUR": true
+    "CAP-EUR": true
   }
 }

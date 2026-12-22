@@ -2056,5 +2056,26 @@
     "aankoopkoers": 0.001212,
     "bedrag_eur": 200.0,
     "kosten_eur": 0.5
+  },
+  {
+    "datum": "2026-12-22T08:51:41.534539+00:00",
+    "type": "VERKOOP",
+    "munt": "MANTRA-EUR",
+    "aantal": 164604.98917722196,
+    "aankoopkoers": 0.001212,
+    "verkoopkoers": 0.001166,
+    "opbrengst_eur": 191.45,
+    "kosten_eur": 0.48,
+    "resultaat_eur": -8.55,
+    "reden": "Verliesgrens bereikt"
+  },
+  {
+    "datum": "2026-12-22T08:51:41.536430+00:00",
+    "type": "AANKOOP",
+    "munt": "WLD-EUR",
+    "aantal": 861.4415427384301,
+    "aankoopkoers": 0.23159,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
   }
 ]

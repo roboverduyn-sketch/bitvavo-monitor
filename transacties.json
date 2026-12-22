@@ -2035,5 +2035,26 @@
     "aankoopkoers": 0.050967,
     "bedrag_eur": 200.0,
     "kosten_eur": 0.5
+  },
+  {
+    "datum": "2026-12-22T01:23:04.538404+00:00",
+    "type": "VERKOOP",
+    "munt": "CFG-EUR",
+    "aantal": 3914.321951121177,
+    "aankoopkoers": 0.050967,
+    "verkoopkoers": 0.049164,
+    "opbrengst_eur": 191.96,
+    "kosten_eur": 0.48,
+    "resultaat_eur": -8.04,
+    "reden": "Verliesgrens bereikt"
+  },
+  {
+    "datum": "2026-12-22T01:23:04.540219+00:00",
+    "type": "AANKOOP",
+    "munt": "MANTRA-EUR",
+    "aantal": 164604.98917722196,
+    "aankoopkoers": 0.001212,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
   }
 ]

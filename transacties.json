@@ -2158,5 +2158,86 @@
     "aankoopkoers": 2.2108,
     "bedrag_eur": 200.0,
     "kosten_eur": 0.5
+  },
+  {
+    "datum": "2026-12-30T15:06:07.996452+00:00",
+    "type": "AANKOOP",
+    "munt": "SUI-EUR",
+    "aantal": 377.8432706113504,
+    "aankoopkoers": 0.528,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
+  },
+  {
+    "datum": "2026-12-30T15:06:07.999212+00:00",
+    "type": "AANKOOP",
+    "munt": "ENA-EUR",
+    "aantal": 1688.9709353436592,
+    "aankoopkoers": 0.11812,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
+  },
+  {
+    "datum": "2026-12-30T15:06:08.001859+00:00",
+    "type": "AANKOOP",
+    "munt": "ETH-EUR",
+    "aantal": 0.13352335264186718,
+    "aankoopkoers": 1494.13,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
+  },
+  {
+    "datum": "2026-12-30T15:06:08.004473+00:00",
+    "type": "AANKOOP",
+    "munt": "USELESS-EUR",
+    "aantal": 1878.9851366403864,
+    "aankoopkoers": 0.106175,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
+  },
+  {
+    "datum": "2026-12-30T15:06:08.007087+00:00",
+    "type": "AANKOOP",
+    "munt": "METIS-EUR",
+    "aantal": 118.35622145395884,
+    "aankoopkoers": 1.6856,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
+  },
+  {
+    "datum": "2026-12-30T15:06:08.009707+00:00",
+    "type": "AANKOOP",
+    "munt": "RENDER-EUR",
+    "aantal": 209.93501723960122,
+    "aankoopkoers": 0.9503,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
+  },
+  {
+    "datum": "2026-12-30T15:06:08.012328+00:00",
+    "type": "AANKOOP",
+    "munt": "ADA-EUR",
+    "aantal": 1680.2934968650975,
+    "aankoopkoers": 0.11873,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
+  },
+  {
+    "datum": "2026-12-30T15:06:08.015303+00:00",
+    "type": "AANKOOP",
+    "munt": "DOGE-EUR",
+    "aantal": 4516.975273004575,
+    "aankoopkoers": 0.044167,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
+  },
+  {
+    "datum": "2026-12-30T15:06:08.018005+00:00",
+    "type": "AANKOOP",
+    "munt": "PUMP-EUR",
+    "aantal": 60405.5006154943,
+    "aankoopkoers": 0.0033027,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
   }
 ]

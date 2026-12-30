@@ -1,5 +1,5 @@
 {
-  "cash": 3633.3295759994126,
+  "cash": 1833.3295759994126,
   "positions": {
     "HUMA-EUR": {
       "buy_price": 0.004731,
@@ -20,6 +20,42 @@
     "NEAR-EUR": {
       "buy_price": 2.2108,
       "amount": 90.2393915699263
+    },
+    "SUI-EUR": {
+      "buy_price": 0.528,
+      "amount": 377.8432706113504
+    },
+    "ENA-EUR": {
+      "buy_price": 0.11812,
+      "amount": 1688.9709353436592
+    },
+    "ETH-EUR": {
+      "buy_price": 1494.13,
+      "amount": 0.13352335264186718
+    },
+    "USELESS-EUR": {
+      "buy_price": 0.106175,
+      "amount": 1878.9851366403864
+    },
+    "METIS-EUR": {
+      "buy_price": 1.6856,
+      "amount": 118.35622145395884
+    },
+    "RENDER-EUR": {
+      "buy_price": 0.9503,
+      "amount": 209.93501723960122
+    },
+    "ADA-EUR": {
+      "buy_price": 0.11873,
+      "amount": 1680.2934968650975
+    },
+    "DOGE-EUR": {
+      "buy_price": 0.044167,
+      "amount": 4516.975273004575
+    },
+    "PUMP-EUR": {
+      "buy_price": 0.0033027,
+      "amount": 60405.5006154943
     }
   },
   "alerts": {
@@ -27,6 +63,15 @@
     "INJ-EUR": true,
     "ZRX-EUR": true,
     "PEPE-EUR": true,
-    "NEAR-EUR": true
+    "NEAR-EUR": true,
+    "SUI-EUR": true,
+    "ENA-EUR": true,
+    "ETH-EUR": true,
+    "USELESS-EUR": true,
+    "METIS-EUR": true,
+    "RENDER-EUR": true,
+    "ADA-EUR": true,
+    "DOGE-EUR": true,
+    "PUMP-EUR": true
   }
 }

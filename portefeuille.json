@@ -1,10 +1,6 @@
 {
-  "cash": 3812.795852412347,
+  "cash": 3633.3295759994126,
   "positions": {
-    "PHA-EUR": {
-      "buy_price": 0.024354,
-      "amount": 8191.724024094317
-    },
     "HUMA-EUR": {
       "buy_price": 0.004731,
       "amount": 42168.938254659275
@@ -16,12 +12,21 @@
     "ZRX-EUR": {
       "buy_price": 0.063058,
       "amount": 3163.773777836167
+    },
+    "PEPE-EUR": {
+      "buy_price": 3.6111e-06,
+      "amount": 55246669.12652461
+    },
+    "NEAR-EUR": {
+      "buy_price": 2.2108,
+      "amount": 90.2393915699263
     }
   },
   "alerts": {
-    "PHA-EUR": true,
     "HUMA-EUR": true,
     "INJ-EUR": true,
-    "ZRX-EUR": true
+    "ZRX-EUR": true,
+    "PEPE-EUR": true,
+    "NEAR-EUR": true
   }
 }

@@ -2128,5 +2128,35 @@
     "aankoopkoers": 0.063058,
     "bedrag_eur": 200.0,
     "kosten_eur": 0.5
+  },
+  {
+    "datum": "2026-12-30T06:19:59.772124+00:00",
+    "type": "VERKOOP",
+    "munt": "PHA-EUR",
+    "aantal": 8191.724024094317,
+    "aankoopkoers": 0.024354,
+    "verkoopkoers": 0.026989,
+    "opbrengst_eur": 220.53,
+    "kosten_eur": 0.55,
+    "resultaat_eur": 20.53,
+    "reden": "Winstdoel bereikt"
+  },
+  {
+    "datum": "2026-12-30T06:19:59.773850+00:00",
+    "type": "AANKOOP",
+    "munt": "PEPE-EUR",
+    "aantal": 55246669.12652461,
+    "aankoopkoers": 3.6111e-06,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
+  },
+  {
+    "datum": "2026-12-30T06:19:59.775491+00:00",
+    "type": "AANKOOP",
+    "munt": "NEAR-EUR",
+    "aantal": 90.2393915699263,
+    "aankoopkoers": 2.2108,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
   }
 ]

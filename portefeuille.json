@@ -1,5 +1,5 @@
 {
-  "cash": 2578.4821137385134,
+  "cash": 1578.4821137385134,
   "positions": {
     "HUMA-EUR": {
       "buy_price": 0.004731,
@@ -40,6 +40,26 @@
     "PHA-EUR": {
       "buy_price": 0.026724,
       "amount": 7465.2464781766585
+    },
+    "BTC-EUR": {
+      "buy_price": 47031.0,
+      "amount": 0.004241909525266165
+    },
+    "PORTAL-EUR": {
+      "buy_price": 0.014905,
+      "amount": 13384.853866675145
+    },
+    "USELESS-EUR": {
+      "buy_price": 0.10474,
+      "amount": 1904.7283452624883
+    },
+    "AAVE-EUR": {
+      "buy_price": 90.289,
+      "amount": 2.2095852970217087
+    },
+    "LINK-EUR": {
+      "buy_price": 7.131,
+      "amount": 27.976615745728935
     }
   },
   "alerts": {
@@ -52,6 +72,11 @@
     "ADA-EUR": true,
     "DOGE-EUR": true,
     "WLFI-EUR": true,
-    "PHA-EUR": true
+    "PHA-EUR": true,
+    "BTC-EUR": true,
+    "PORTAL-EUR": true,
+    "USELESS-EUR": true,
+    "AAVE-EUR": true,
+    "LINK-EUR": true
   }
 }

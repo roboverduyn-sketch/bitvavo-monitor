@@ -2329,5 +2329,50 @@
     "aankoopkoers": 0.026724,
     "bedrag_eur": 200.0,
     "kosten_eur": 0.5
+  },
+  {
+    "datum": "2026-12-30T23:17:54.022725+00:00",
+    "type": "AANKOOP",
+    "munt": "BTC-EUR",
+    "aantal": 0.004241909525266165,
+    "aankoopkoers": 47031.0,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
+  },
+  {
+    "datum": "2026-12-30T23:17:54.025690+00:00",
+    "type": "AANKOOP",
+    "munt": "PORTAL-EUR",
+    "aantal": 13384.853866675145,
+    "aankoopkoers": 0.014905,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
+  },
+  {
+    "datum": "2026-12-30T23:17:54.028527+00:00",
+    "type": "AANKOOP",
+    "munt": "USELESS-EUR",
+    "aantal": 1904.7283452624883,
+    "aankoopkoers": 0.10474,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
+  },
+  {
+    "datum": "2026-12-30T23:17:54.031311+00:00",
+    "type": "AANKOOP",
+    "munt": "AAVE-EUR",
+    "aantal": 2.2095852970217087,
+    "aankoopkoers": 90.289,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
+  },
+  {
+    "datum": "2026-12-30T23:17:54.034086+00:00",
+    "type": "AANKOOP",
+    "munt": "LINK-EUR",
+    "aantal": 27.976615745728935,
+    "aankoopkoers": 7.131,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
   }
 ]

@@ -35,6 +35,15 @@ NIEUWSBRONNEN = {
 
     "Cointelegraph": "https://cointelegraph.com/rss",
     "Crypto Insiders": "https://www.crypto-insiders.nl/feed/",
+    "Decrypt": "https://decrypt.co/feed",
+
+    "The Block": "https://www.theblock.co/rss.xml",
+
+    "CryptoSlate": "https://cryptoslate.com/feed/",
+
+    "Bitcoin Magazine": "https://bitcoinmagazine.com/feed",
+
+    "BeInCrypto": "https://beincrypto.com/feed/",
 }
 
 def haal_nieuws_op(url):

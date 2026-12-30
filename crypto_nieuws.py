@@ -34,7 +34,7 @@ NIEUWSBRONNEN = {
     "CoinDesk": "https://www.coindesk.com/arc/outboundfeeds/rss/",
 
     "Cointelegraph": "https://cointelegraph.com/rss"
-
+    "Crypto Insiders": "https://www.crypto-insiders.nl/feed/",
 }
 
 def haal_nieuws_op(url):

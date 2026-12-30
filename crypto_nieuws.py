@@ -88,7 +88,17 @@ def stuur_telegram(bericht):
 
         print("Telegram-status:", antwoord.status)
 BELANGRIJKE_WOORDEN = [
+    "uranium",
 
+    "xu3o8",
+
+    "uranium.io",
+
+    "nuclear energy",
+
+    "nuclear power",
+
+    "tokenized commodities",
     "etf approval",
 
     "etf rejection",

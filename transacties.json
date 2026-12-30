@@ -2239,5 +2239,95 @@
     "aankoopkoers": 0.0033027,
     "bedrag_eur": 200.0,
     "kosten_eur": 0.5
+  },
+  {
+    "datum": "2026-12-30T21:21:08.225463+00:00",
+    "type": "VERKOOP",
+    "munt": "SUI-EUR",
+    "aantal": 377.8432706113504,
+    "aankoopkoers": 0.528,
+    "verkoopkoers": 0.50485,
+    "opbrengst_eur": 190.28,
+    "kosten_eur": 0.48,
+    "resultaat_eur": -9.72,
+    "reden": "Verliesgrens bereikt"
+  },
+  {
+    "datum": "2026-12-30T21:21:08.228729+00:00",
+    "type": "VERKOOP",
+    "munt": "ENA-EUR",
+    "aantal": 1688.9709353436592,
+    "aankoopkoers": 0.11812,
+    "verkoopkoers": 0.114523,
+    "opbrengst_eur": 192.94,
+    "kosten_eur": 0.48,
+    "resultaat_eur": -7.06,
+    "reden": "Verliesgrens bereikt"
+  },
+  {
+    "datum": "2026-12-30T21:21:08.231718+00:00",
+    "type": "VERKOOP",
+    "munt": "USELESS-EUR",
+    "aantal": 1878.9851366403864,
+    "aankoopkoers": 0.106175,
+    "verkoopkoers": 0.100409,
+    "opbrengst_eur": 188.2,
+    "kosten_eur": 0.47,
+    "resultaat_eur": -11.8,
+    "reden": "Verliesgrens bereikt"
+  },
+  {
+    "datum": "2026-12-30T21:21:08.234604+00:00",
+    "type": "VERKOOP",
+    "munt": "METIS-EUR",
+    "aantal": 118.35622145395884,
+    "aankoopkoers": 1.6856,
+    "verkoopkoers": 1.6042,
+    "opbrengst_eur": 189.39,
+    "kosten_eur": 0.47,
+    "resultaat_eur": -10.61,
+    "reden": "Verliesgrens bereikt"
+  },
+  {
+    "datum": "2026-12-30T21:21:08.237575+00:00",
+    "type": "VERKOOP",
+    "munt": "RENDER-EUR",
+    "aantal": 209.93501723960122,
+    "aankoopkoers": 0.9503,
+    "verkoopkoers": 0.9179,
+    "opbrengst_eur": 192.22,
+    "kosten_eur": 0.48,
+    "resultaat_eur": -7.78,
+    "reden": "Verliesgrens bereikt"
+  },
+  {
+    "datum": "2026-12-30T21:21:08.240691+00:00",
+    "type": "VERKOOP",
+    "munt": "PUMP-EUR",
+    "aantal": 60405.5006154943,
+    "aankoopkoers": 0.0033027,
+    "verkoopkoers": 0.0031886,
+    "opbrengst_eur": 192.13,
+    "kosten_eur": 0.48,
+    "resultaat_eur": -7.87,
+    "reden": "Verliesgrens bereikt"
+  },
+  {
+    "datum": "2026-12-30T21:21:08.243725+00:00",
+    "type": "AANKOOP",
+    "munt": "WLFI-EUR",
+    "aantal": 32492.059752897887,
+    "aankoopkoers": 0.00614,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
+  },
+  {
+    "datum": "2026-12-30T21:21:08.247753+00:00",
+    "type": "AANKOOP",
+    "munt": "PHA-EUR",
+    "aantal": 7465.2464781766585,
+    "aankoopkoers": 0.026724,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
   }
 ]

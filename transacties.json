@@ -2119,5 +2119,14 @@
     "aankoopkoers": 4.5932,
     "bedrag_eur": 200.0,
     "kosten_eur": 0.5
+  },
+  {
+    "datum": "2026-12-30T01:33:06.845483+00:00",
+    "type": "AANKOOP",
+    "munt": "ZRX-EUR",
+    "aantal": 3163.773777836167,
+    "aankoopkoers": 0.063058,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
   }
 ]

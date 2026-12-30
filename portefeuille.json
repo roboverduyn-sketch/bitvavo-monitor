@@ -1,5 +1,5 @@
 {
-  "cash": 4012.795852412347,
+  "cash": 3812.795852412347,
   "positions": {
     "PHA-EUR": {
       "buy_price": 0.024354,
@@ -12,11 +12,16 @@
     "INJ-EUR": {
       "buy_price": 4.5932,
       "amount": 43.43404312522707
+    },
+    "ZRX-EUR": {
+      "buy_price": 0.063058,
+      "amount": 3163.773777836167
     }
   },
   "alerts": {
     "PHA-EUR": true,
     "HUMA-EUR": true,
-    "INJ-EUR": true
+    "INJ-EUR": true,
+    "ZRX-EUR": true
   }
 }

@@ -2479,5 +2479,47 @@
     "aankoopkoers": 2.2404,
     "bedrag_eur": 200.0,
     "kosten_eur": 0.5
+  },
+  {
+    "datum": "2026-12-31T23:11:30.574861+00:00",
+    "type": "VERKOOP",
+    "munt": "HUMA-EUR",
+    "aantal": 42168.938254659275,
+    "aankoopkoers": 0.004731,
+    "verkoopkoers": 0.005328,
+    "opbrengst_eur": 224.11,
+    "kosten_eur": 0.56,
+    "resultaat_eur": 24.11,
+    "reden": "Winstdoel bereikt"
+  },
+  {
+    "datum": "2026-12-31T23:11:30.576733+00:00",
+    "type": "VERKOOP",
+    "munt": "ZRX-EUR",
+    "aantal": 3163.773777836167,
+    "aankoopkoers": 0.063058,
+    "verkoopkoers": 0.061118,
+    "opbrengst_eur": 192.88,
+    "kosten_eur": 0.48,
+    "resultaat_eur": -7.12,
+    "reden": "Verliesgrens bereikt"
+  },
+  {
+    "datum": "2026-12-31T23:11:30.578650+00:00",
+    "type": "AANKOOP",
+    "munt": "XAI-EUR",
+    "aantal": 46983.47861212213,
+    "aankoopkoers": 0.0042462,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
+  },
+  {
+    "datum": "2026-12-31T23:11:30.592534+00:00",
+    "type": "AANKOOP",
+    "munt": "C-EUR",
+    "aantal": 3883.6139163479274,
+    "aankoopkoers": 0.05137,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
   }
 ]

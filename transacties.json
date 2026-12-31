@@ -2374,5 +2374,26 @@
     "aankoopkoers": 7.131,
     "bedrag_eur": 200.0,
     "kosten_eur": 0.5
+  },
+  {
+    "datum": "2026-12-31T02:39:59.442324+00:00",
+    "type": "VERKOOP",
+    "munt": "NEAR-EUR",
+    "aantal": 90.2393915699263,
+    "aankoopkoers": 2.2108,
+    "verkoopkoers": 2.4764,
+    "opbrengst_eur": 222.91,
+    "kosten_eur": 0.56,
+    "resultaat_eur": 22.91,
+    "reden": "Winstdoel bereikt"
+  },
+  {
+    "datum": "2026-12-31T02:39:59.445463+00:00",
+    "type": "AANKOOP",
+    "munt": "ARB-EUR",
+    "aantal": 2110.0078993420734,
+    "aankoopkoers": 0.09455,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
   }
 ]

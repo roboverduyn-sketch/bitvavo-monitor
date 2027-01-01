@@ -2533,5 +2533,137 @@
     "kosten_eur": 0.48,
     "resultaat_eur": -8.06,
     "reden": "Verliesgrens bereikt"
+  },
+  {
+    "datum": "2027-01-01T22:44:21.535859+00:00",
+    "type": "VERKOOP",
+    "munt": "DOGE-EUR",
+    "aantal": 4516.975273004575,
+    "aankoopkoers": 0.044167,
+    "verkoopkoers": 0.041659,
+    "opbrengst_eur": 187.7,
+    "kosten_eur": 0.47,
+    "resultaat_eur": -12.3,
+    "reden": "Verliesgrens bereikt"
+  },
+  {
+    "datum": "2027-01-01T22:44:21.539081+00:00",
+    "type": "VERKOOP",
+    "munt": "PHA-EUR",
+    "aantal": 7465.2464781766585,
+    "aankoopkoers": 0.026724,
+    "verkoopkoers": 0.025625,
+    "opbrengst_eur": 190.82,
+    "kosten_eur": 0.48,
+    "resultaat_eur": -9.18,
+    "reden": "Verliesgrens bereikt"
+  },
+  {
+    "datum": "2027-01-01T22:44:21.542219+00:00",
+    "type": "VERKOOP",
+    "munt": "BTC-EUR",
+    "aantal": 0.004241909525266165,
+    "aankoopkoers": 47031.0,
+    "verkoopkoers": 45105.0,
+    "opbrengst_eur": 190.85,
+    "kosten_eur": 0.48,
+    "resultaat_eur": -9.15,
+    "reden": "Verliesgrens bereikt"
+  },
+  {
+    "datum": "2027-01-01T22:44:21.545330+00:00",
+    "type": "VERKOOP",
+    "munt": "AAVE-EUR",
+    "aantal": 2.2095852970217087,
+    "aankoopkoers": 90.289,
+    "verkoopkoers": 87.715,
+    "opbrengst_eur": 193.33,
+    "kosten_eur": 0.48,
+    "resultaat_eur": -6.67,
+    "reden": "Verliesgrens bereikt"
+  },
+  {
+    "datum": "2027-01-01T22:44:21.548413+00:00",
+    "type": "VERKOOP",
+    "munt": "LINK-EUR",
+    "aantal": 27.976615745728935,
+    "aankoopkoers": 7.131,
+    "verkoopkoers": 6.89,
+    "opbrengst_eur": 192.28,
+    "kosten_eur": 0.48,
+    "resultaat_eur": -7.72,
+    "reden": "Verliesgrens bereikt"
+  },
+  {
+    "datum": "2027-01-01T22:44:21.551474+00:00",
+    "type": "VERKOOP",
+    "munt": "AERO-EUR",
+    "aantal": 527.0699502861034,
+    "aankoopkoers": 0.37851,
+    "verkoopkoers": 0.36532,
+    "opbrengst_eur": 192.07,
+    "kosten_eur": 0.48,
+    "resultaat_eur": -7.93,
+    "reden": "Verliesgrens bereikt"
+  },
+  {
+    "datum": "2027-01-01T22:44:21.554643+00:00",
+    "type": "VERKOOP",
+    "munt": "XAI-EUR",
+    "aantal": 46983.47861212213,
+    "aankoopkoers": 0.0042462,
+    "verkoopkoers": 0.0040128,
+    "opbrengst_eur": 188.06,
+    "kosten_eur": 0.47,
+    "resultaat_eur": -11.94,
+    "reden": "Verliesgrens bereikt"
+  },
+  {
+    "datum": "2027-01-01T22:44:21.557762+00:00",
+    "type": "VERKOOP",
+    "munt": "C-EUR",
+    "aantal": 3883.6139163479274,
+    "aankoopkoers": 0.05137,
+    "verkoopkoers": 0.049685,
+    "opbrengst_eur": 192.47,
+    "kosten_eur": 0.48,
+    "resultaat_eur": -7.53,
+    "reden": "Verliesgrens bereikt"
+  },
+  {
+    "datum": "2027-01-01T22:44:21.560913+00:00",
+    "type": "AANKOOP",
+    "munt": "QNT-EUR",
+    "aantal": 1.7481707578232828,
+    "aankoopkoers": 114.12,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
+  },
+  {
+    "datum": "2027-01-01T22:44:21.564095+00:00",
+    "type": "AANKOOP",
+    "munt": "VVV-EUR",
+    "aantal": 5.721614284811087,
+    "aankoopkoers": 34.868,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
+  },
+  {
+    "datum": "2027-01-01T22:44:21.567268+00:00",
+    "type": "AANKOOP",
+    "munt": "TURBO-EUR",
+    "aantal": 372537.43442409806,
+    "aankoopkoers": 0.00053552,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
+  },
+  {
+    "datum": "2027-01-01T22:44:21.570489+00:00",
+    "type": "AANKOOP",
+    "munt": "TLM-EUR",
+    "aantal": 279300.06983549125,
+    "aankoopkoers": 0.00071429,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
   }
 ]

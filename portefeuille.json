@@ -1,13 +1,9 @@
 {
-  "cash": 1563.2062653645173,
+  "cash": 1755.1493535607833,
   "positions": {
     "INJ-EUR": {
       "buy_price": 4.5932,
       "amount": 43.43404312522707
-    },
-    "PEPE-EUR": {
-      "buy_price": 3.6111e-06,
-      "amount": 55246669.12652461
     },
     "ETH-EUR": {
       "buy_price": 1494.13,
@@ -64,7 +60,6 @@
   },
   "alerts": {
     "INJ-EUR": true,
-    "PEPE-EUR": true,
     "ETH-EUR": true,
     "ADA-EUR": true,
     "DOGE-EUR": true,

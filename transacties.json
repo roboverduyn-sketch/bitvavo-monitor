@@ -2521,5 +2521,17 @@
     "aankoopkoers": 0.05137,
     "bedrag_eur": 200.0,
     "kosten_eur": 0.5
+  },
+  {
+    "datum": "2027-01-01T16:44:52.283640+00:00",
+    "type": "VERKOOP",
+    "munt": "PEPE-EUR",
+    "aantal": 55246669.12652461,
+    "aankoopkoers": 3.6111e-06,
+    "verkoopkoers": 3.483e-06,
+    "opbrengst_eur": 191.94,
+    "kosten_eur": 0.48,
+    "resultaat_eur": -8.06,
+    "reden": "Verliesgrens bereikt"
   }
 ]

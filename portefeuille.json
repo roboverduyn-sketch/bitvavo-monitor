@@ -1,32 +1,12 @@
 {
-  "cash": 3423.809593902246,
+  "cash": 4177.11205378254,
   "positions": {
-    "ETH-EUR": {
-      "buy_price": 1494.13,
-      "amount": 0.13352335264186718
-    },
-    "QNT-EUR": {
-      "buy_price": 114.12,
-      "amount": 1.7481707578232828
-    },
-    "VVV-EUR": {
-      "buy_price": 34.868,
-      "amount": 5.721614284811087
-    },
-    "TLM-EUR": {
-      "buy_price": 0.00071429,
-      "amount": 279300.06983549125
-    },
-    "CVC-EUR": {
-      "buy_price": 0.009028,
-      "amount": 22098.05570256901
+    "GRASS-EUR": {
+      "buy_price": 0.34598,
+      "amount": 576.6265300965172
     }
   },
   "alerts": {
-    "ETH-EUR": true,
-    "QNT-EUR": true,
-    "VVV-EUR": true,
-    "TLM-EUR": true,
-    "CVC-EUR": true
+    "GRASS-EUR": true
   }
 }

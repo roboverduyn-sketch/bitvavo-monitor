@@ -2767,5 +2767,74 @@
     "aankoopkoers": 0.009028,
     "bedrag_eur": 200.0,
     "kosten_eur": 0.5
+  },
+  {
+    "datum": "2027-01-02T11:27:55.817075+00:00",
+    "type": "VERKOOP",
+    "munt": "ETH-EUR",
+    "aantal": 0.13352335264186718,
+    "aankoopkoers": 1494.13,
+    "verkoopkoers": 1454.93,
+    "opbrengst_eur": 193.78,
+    "kosten_eur": 0.49,
+    "resultaat_eur": -6.22,
+    "reden": "Verliesgrens bereikt"
+  },
+  {
+    "datum": "2027-01-02T11:27:55.824701+00:00",
+    "type": "VERKOOP",
+    "munt": "QNT-EUR",
+    "aantal": 1.7481707578232828,
+    "aankoopkoers": 114.12,
+    "verkoopkoers": 110.0,
+    "opbrengst_eur": 191.82,
+    "kosten_eur": 0.48,
+    "resultaat_eur": -8.18,
+    "reden": "Verliesgrens bereikt"
+  },
+  {
+    "datum": "2027-01-02T11:27:55.830705+00:00",
+    "type": "VERKOOP",
+    "munt": "VVV-EUR",
+    "aantal": 5.721614284811087,
+    "aankoopkoers": 34.868,
+    "verkoopkoers": 33.754,
+    "opbrengst_eur": 192.64,
+    "kosten_eur": 0.48,
+    "resultaat_eur": -7.36,
+    "reden": "Verliesgrens bereikt"
+  },
+  {
+    "datum": "2027-01-02T11:27:55.833331+00:00",
+    "type": "VERKOOP",
+    "munt": "TLM-EUR",
+    "aantal": 279300.06983549125,
+    "aankoopkoers": 0.00071429,
+    "verkoopkoers": 0.00067655,
+    "opbrengst_eur": 188.49,
+    "kosten_eur": 0.47,
+    "resultaat_eur": -11.51,
+    "reden": "Verliesgrens bereikt"
+  },
+  {
+    "datum": "2027-01-02T11:27:55.835985+00:00",
+    "type": "VERKOOP",
+    "munt": "CVC-EUR",
+    "aantal": 22098.05570256901,
+    "aankoopkoers": 0.009028,
+    "verkoopkoers": 0.008464,
+    "opbrengst_eur": 186.57,
+    "kosten_eur": 0.47,
+    "resultaat_eur": -13.43,
+    "reden": "Verliesgrens bereikt"
+  },
+  {
+    "datum": "2027-01-02T11:27:55.838641+00:00",
+    "type": "AANKOOP",
+    "munt": "GRASS-EUR",
+    "aantal": 576.6265300965172,
+    "aankoopkoers": 0.34598,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
   }
 ]

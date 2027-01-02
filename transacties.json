@@ -2665,5 +2665,38 @@
     "aankoopkoers": 0.00071429,
     "bedrag_eur": 200.0,
     "kosten_eur": 0.5
+  },
+  {
+    "datum": "2027-01-02T00:22:59.886375+00:00",
+    "type": "VERKOOP",
+    "munt": "ADA-EUR",
+    "aantal": 1680.2934968650975,
+    "aankoopkoers": 0.11873,
+    "verkoopkoers": 0.11488,
+    "opbrengst_eur": 192.55,
+    "kosten_eur": 0.48,
+    "resultaat_eur": -7.45,
+    "reden": "Verliesgrens bereikt"
+  },
+  {
+    "datum": "2027-01-02T00:22:59.889081+00:00",
+    "type": "VERKOOP",
+    "munt": "AXS-EUR",
+    "aantal": 396.2682428896475,
+    "aankoopkoers": 0.50345,
+    "verkoopkoers": 0.48433,
+    "opbrengst_eur": 191.44,
+    "kosten_eur": 0.48,
+    "resultaat_eur": -8.56,
+    "reden": "Verliesgrens bereikt"
+  },
+  {
+    "datum": "2027-01-02T00:22:59.891692+00:00",
+    "type": "AANKOOP",
+    "munt": "RED-EUR",
+    "aantal": 2061.6874406588367,
+    "aankoopkoers": 0.096766,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
   }
 ]

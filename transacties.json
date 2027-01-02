@@ -2698,5 +2698,74 @@
     "aankoopkoers": 0.096766,
     "bedrag_eur": 200.0,
     "kosten_eur": 0.5
+  },
+  {
+    "datum": "2027-01-02T03:28:04.379748+00:00",
+    "type": "VERKOOP",
+    "munt": "INJ-EUR",
+    "aantal": 43.43404312522707,
+    "aankoopkoers": 4.5932,
+    "verkoopkoers": 4.457,
+    "opbrengst_eur": 193.1,
+    "kosten_eur": 0.48,
+    "resultaat_eur": -6.9,
+    "reden": "Verliesgrens bereikt"
+  },
+  {
+    "datum": "2027-01-02T03:28:04.386733+00:00",
+    "type": "VERKOOP",
+    "munt": "CC-EUR",
+    "aantal": 2112.39845073529,
+    "aankoopkoers": 0.094443,
+    "verkoopkoers": 0.092022,
+    "opbrengst_eur": 193.9,
+    "kosten_eur": 0.49,
+    "resultaat_eur": -6.1,
+    "reden": "Verliesgrens bereikt"
+  },
+  {
+    "datum": "2027-01-02T03:28:04.393370+00:00",
+    "type": "VERKOOP",
+    "munt": "LIGHTER-EUR",
+    "aantal": 89.04715536636003,
+    "aankoopkoers": 2.2404,
+    "verkoopkoers": 2.1454,
+    "opbrengst_eur": 190.56,
+    "kosten_eur": 0.48,
+    "resultaat_eur": -9.44,
+    "reden": "Verliesgrens bereikt"
+  },
+  {
+    "datum": "2027-01-02T03:28:04.400026+00:00",
+    "type": "VERKOOP",
+    "munt": "TURBO-EUR",
+    "aantal": 372537.43442409806,
+    "aankoopkoers": 0.00053552,
+    "verkoopkoers": 0.00051818,
+    "opbrengst_eur": 192.56,
+    "kosten_eur": 0.48,
+    "resultaat_eur": -7.44,
+    "reden": "Verliesgrens bereikt"
+  },
+  {
+    "datum": "2027-01-02T03:28:04.406022+00:00",
+    "type": "VERKOOP",
+    "munt": "RED-EUR",
+    "aantal": 2061.6874406588367,
+    "aankoopkoers": 0.096766,
+    "verkoopkoers": 0.090907,
+    "opbrengst_eur": 186.95,
+    "kosten_eur": 0.47,
+    "resultaat_eur": -13.05,
+    "reden": "Verliesgrens bereikt"
+  },
+  {
+    "datum": "2027-01-02T03:28:04.409930+00:00",
+    "type": "AANKOOP",
+    "munt": "CVC-EUR",
+    "aantal": 22098.05570256901,
+    "aankoopkoers": 0.009028,
+    "bedrag_eur": 200.0,
+    "kosten_eur": 0.5
   }
 ]

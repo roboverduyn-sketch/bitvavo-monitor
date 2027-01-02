@@ -1,21 +1,9 @@
 {
-  "cash": 2666.730592637464,
+  "cash": 3423.809593902246,
   "positions": {
-    "INJ-EUR": {
-      "buy_price": 4.5932,
-      "amount": 43.43404312522707
-    },
     "ETH-EUR": {
       "buy_price": 1494.13,
       "amount": 0.13352335264186718
-    },
-    "CC-EUR": {
-      "buy_price": 0.094443,
-      "amount": 2112.39845073529
-    },
-    "LIGHTER-EUR": {
-      "buy_price": 2.2404,
-      "amount": 89.04715536636003
     },
     "QNT-EUR": {
       "buy_price": 114.12,
@@ -25,28 +13,20 @@
       "buy_price": 34.868,
       "amount": 5.721614284811087
     },
-    "TURBO-EUR": {
-      "buy_price": 0.00053552,
-      "amount": 372537.43442409806
-    },
     "TLM-EUR": {
       "buy_price": 0.00071429,
       "amount": 279300.06983549125
     },
-    "RED-EUR": {
-      "buy_price": 0.096766,
-      "amount": 2061.6874406588367
+    "CVC-EUR": {
+      "buy_price": 0.009028,
+      "amount": 22098.05570256901
     }
   },
   "alerts": {
-    "INJ-EUR": true,
     "ETH-EUR": true,
-    "CC-EUR": true,
-    "LIGHTER-EUR": true,
     "QNT-EUR": true,
     "VVV-EUR": true,
-    "TURBO-EUR": true,
     "TLM-EUR": true,
-    "RED-EUR": true
+    "CVC-EUR": true
   }
 }
